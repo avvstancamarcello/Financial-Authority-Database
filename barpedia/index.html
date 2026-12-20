@@ -6,8 +6,82 @@
 <title>AMEV Bar-pedia - Avvocati nel Mondo Effettiva Verifica | Verifica Albo Avvocati</title>
 <meta name="description" content="Sei stato truffato e un avvocato ti promette di recuperare i capitali rubati? Prima di pagare, verifica se risulta davvero iscritto al Bar / Albo ufficiale del suo Paese. Effettiva Verifica AMEV.">
 <link rel="canonical" href="https://www.amevfirenze.it/barpedia/">
+<style>
+:root {
+  color-scheme: light;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  background: #f2e7d2;
+  color: #3f2d1f;
+}
+* { box-sizing: border-box; }
+body { margin: 0; min-height: 100vh; padding: 28px 16px 48px; }
+.page-column {
+  width: min(920px, 100%);
+  margin-inline: auto;
+}
+.language-switcher {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(126px, 100%), 1fr));
+  gap: 10px;
+  margin-bottom: 20px;
+}
+.language-switcher button {
+  display: inline-flex;
+  min-height: 46px;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 9px 12px;
+  border: 1px solid rgba(63, 45, 31, .2);
+  border-radius: 10px;
+  color: #fff;
+  font: inherit;
+  font-size: .95rem;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 2px 5px rgba(63, 45, 31, .12);
+  transition: transform .18s ease, box-shadow .18s ease;
+}
+.language-switcher button:hover { transform: translateY(-2px); box-shadow: 0 5px 12px rgba(63, 45, 31, .2); }
+.language-switcher button:focus-visible { outline: 3px solid #6c4a24; outline-offset: 3px; }
+.language-switcher button[aria-pressed="true"] { box-shadow: inset 0 0 0 2px #f4d47d, 0 2px 5px rgba(63, 45, 31, .16); }
+.language-flag { font-size: 1.3rem; line-height: 1; }
+.language-button--it { background: #18764b; }
+.language-button--en { background: #315a82; }
+.language-button--es { background: #a53632; }
+.language-button--fr { background: #345b91; }
+.language-button--de { background: #403d39; }
+.language-button--pt { background: #08734f; }
+.language-button--nl { background: #aa5a25; }
+.language-button--pl { background: #9e364a; }
+.language-button--ro { background: #31509a; }
+.language-notice {
+  margin-block: 0 18px;
+  color: #654d36;
+  font-size: .92rem;
+  font-style: italic;
+}
+.page-content {
+  padding: clamp(20px, 4vw, 40px);
+  border: 1px solid #d5c2a3;
+  border-radius: 16px;
+  background: #fbf6ec;
+  box-shadow: 0 10px 28px rgba(63, 45, 31, .1);
+}
+h1, h2 { color: #382719; line-height: 1.25; text-align: left; }
+h1 { margin-top: 0; font-size: clamp(1.7rem, 4vw, 2.4rem); }
+h2 { margin-top: 2rem; font-size: clamp(1.3rem, 3vw, 1.7rem); }
+p, li { line-height: 1.7; text-align: justify; text-wrap: pretty; }
+a { color: #76451f; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+a:hover { color: #4b2b16; }
+li { padding-inline-start: .2rem; margin-block: .35rem; }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; }
+}
+</style>
 </head>
 <body>
+<main class="page-column page-content">
 <h1>AMEV - Avvocati nel Mondo Effettiva Verifica</h1>
 <p><strong>Bar-pedia</strong> - Pagina esplicativa · non è un Ordine professionale, non certifica avvocati.</p>
 
@@ -34,6 +108,7 @@
 <p><strong>Se non risulta:</strong> non pagare anticipi. Consulta la <a href="/authority/amev-equivalenza-lang-9-EU.html">Scheda Equivalenza AMEV</a> e la <a href="/">Scheda Paese AMEV</a> per denunciare.</p>
 <p><strong>Nota metodologica:</strong> AMEV è marchio informativo di www.amevfirenze.it. Non è un'Autorità di vigilanza né un Ordine professionale. Non certifica avvocati. Rimanda sempre alla fonte ufficiale.</p>
 <p><a href="/">Torna alla pagina iniziale AMEV</a> | <a href="/#countries-section">Financial Authority Database - Autorità Finanziarie</a></p>
+</main>
 <script src="/barpedia/i18n.js" defer></script>
 </body>
 </html>

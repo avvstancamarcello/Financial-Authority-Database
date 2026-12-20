@@ -196,19 +196,33 @@
   });
 
   var notice = document.createElement('p');
+  notice.className = 'page-column language-notice';
   var bar = document.createElement('nav');
+  bar.className = 'page-column language-switcher';
   bar.setAttribute('aria-label', 'Language');
   var buttons = {};
+  var FLAGS = {
+    it: '🇮🇹', en: '🇬🇧', es: '🇪🇸', fr: '🇫🇷', de: '🇩🇪',
+    pt: '🇵🇹', nl: '🇳🇱', pl: '🇵🇱', ro: '🇷🇴'
+  };
 
   function addButton(code, label) {
     var b = document.createElement('button');
     b.type = 'button';
-    b.textContent = label;
+    b.className = 'language-button language-button--' + code;
     b.lang = code;
+    b.setAttribute('aria-label', label);
+    var flag = document.createElement('span');
+    flag.className = 'language-flag';
+    flag.setAttribute('aria-hidden', 'true');
+    flag.textContent = FLAGS[code];
+    var name = document.createElement('span');
+    name.textContent = label;
+    b.appendChild(flag);
+    b.appendChild(name);
     b.addEventListener('click', function () { apply(code); });
     buttons[code] = b;
     bar.appendChild(b);
-    bar.appendChild(document.createTextNode(' '));
   }
 
   function apply(code) {
