@@ -20,18 +20,22 @@ body { margin: 0; min-height: 100vh; padding: 28px 16px 48px; }
   margin-inline: auto;
 }
 .language-switcher {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(126px, 100%), 1fr));
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: stretch;
   gap: 10px;
-  margin-bottom: 20px;
+  margin: 0 auto 16px;
 }
 .language-switcher button {
   display: inline-flex;
-  min-height: 46px;
+  flex: 0 1 132px;
+  min-height: 68px;
+  flex-direction: column;
   align-items: center;
   justify-content: center;
-  gap: 8px;
-  padding: 9px 12px;
+  gap: 5px;
+  padding: 8px 12px;
   border: 1px solid rgba(63, 45, 31, .2);
   border-radius: 10px;
   color: #fff;
@@ -45,7 +49,7 @@ body { margin: 0; min-height: 100vh; padding: 28px 16px 48px; }
 .language-switcher button:hover { transform: translateY(-2px); box-shadow: 0 5px 12px rgba(63, 45, 31, .2); }
 .language-switcher button:focus-visible { outline: 3px solid #6c4a24; outline-offset: 3px; }
 .language-switcher button[aria-pressed="true"] { box-shadow: inset 0 0 0 2px #f4d47d, 0 2px 5px rgba(63, 45, 31, .16); }
-.language-flag { font-size: 1.3rem; line-height: 1; }
+.language-flag { font-size: 1.45rem; line-height: 1; }
 .language-button--it { background: #18764b; }
 .language-button--en { background: #315a82; }
 .language-button--es { background: #a53632; }
@@ -56,23 +60,24 @@ body { margin: 0; min-height: 100vh; padding: 28px 16px 48px; }
 .language-button--pl { background: #9e364a; }
 .language-button--ro { background: #31509a; }
 .language-notice {
-  margin-block: 0 18px;
+  margin: 0 auto 18px;
   color: #654d36;
   font-size: .92rem;
   font-style: italic;
+  text-align: center;
 }
 .page-content {
   padding: clamp(20px, 4vw, 40px);
-  border: 1px solid #d5c2a3;
+  border: 1px solid #cbb38f;
   border-radius: 16px;
-  background: #fbf6ec;
-  box-shadow: 0 10px 28px rgba(63, 45, 31, .1);
+  background: #ead9bd;
+  box-shadow: 0 10px 28px rgba(63, 45, 31, .12);
 }
 h1, h2 { color: #382719; line-height: 1.25; text-align: left; }
 h1 { margin-top: 0; font-size: clamp(1.7rem, 4vw, 2.4rem); }
 h2 { margin-top: 2rem; font-size: clamp(1.3rem, 3vw, 1.7rem); }
 p, li { line-height: 1.7; text-align: justify; text-wrap: pretty; }
-a { color: #76451f; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+a { color: #693e1c; text-decoration-thickness: 1px; text-underline-offset: 3px; }
 a:hover { color: #4b2b16; }
 li { padding-inline-start: .2rem; margin-block: .35rem; }
 @media (prefers-reduced-motion: reduce) {
