@@ -79,7 +79,48 @@ h2 { margin-top: 2rem; font-size: clamp(1.3rem, 3vw, 1.7rem); }
 p, li { line-height: 1.7; text-align: justify; text-wrap: pretty; }
 a { color: #693e1c; text-decoration-thickness: 1px; text-underline-offset: 3px; }
 a:hover { color: #4b2b16; }
-li { padding-inline-start: .2rem; margin-block: .35rem; }
+.country-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(230px, 100%), 1fr));
+  gap: 10px;
+  padding: 0;
+  list-style: none;
+}
+.country-grid li { margin: 0; padding: 0; }
+.country-link {
+  display: flex;
+  min-height: 58px;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 16px;
+  border: 1px solid #c5aa83;
+  border-radius: 10px;
+  background: #f7edda;
+  color: #50351f;
+  font-weight: 650;
+  text-align: left;
+  text-decoration: none;
+  box-shadow: 0 2px 5px rgba(63, 45, 31, .08);
+  transition: transform .18s ease, box-shadow .18s ease, background .18s ease;
+}
+.country-link::before {
+  flex: 0 0 auto;
+  font-size: 1.55rem;
+  line-height: 1;
+}
+.country-link--uk::before { content: "🇬🇧"; }
+.country-link--ch::before { content: "🇨🇭"; }
+.country-link--es::before { content: "🇪🇸"; }
+.country-link--de::before { content: "🇩🇪"; }
+.country-link--it::before { content: "🇮🇹"; }
+.country-link--us::before { content: "🇺🇸"; }
+.country-link:hover {
+  transform: translateY(-2px);
+  background: #fff7e8;
+  color: #3f2d1f;
+  box-shadow: 0 5px 12px rgba(63, 45, 31, .15);
+}
+.country-link:focus-visible { outline: 3px solid #6c4a24; outline-offset: 3px; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; }
 }
@@ -101,14 +142,16 @@ li { padding-inline-start: .2rem; margin-block: .35rem; }
 
 <h2>Verifica per Paese - Bar / Albo Ufficiale</h2>
 <p>Scegli il Paese. Verrai rimandato alla fonte ufficiale, non a una nostra certificazione.</p>
-<ul>
-  <li><a href="/barpedia/uk.html">Regno Unito - Bar Council / Solicitors Regulation Authority</a></li>
-  <li><a href="/barpedia/ch.html">Svizzera - Ordine Avvocati Cantonale</a></li>
-  <li><a href="/barpedia/es.html">Spagna - Consejo General de la Abogacía Española</a></li>
-  <li><a href="/barpedia/de.html">Germania - Bundesrechtsanwaltskammer</a></li>
-  <li><a href="/barpedia/it.html">Italia - Consiglio Nazionale Forense</a></li>
-  <li><a href="/barpedia/us.html">USA - State Bar</a></li>
+<nav aria-label="Country">
+<ul class="country-grid">
+  <li><a class="country-link country-link--uk" href="/barpedia/uk.html">Regno Unito - Bar Council / Solicitors Regulation Authority</a></li>
+  <li><a class="country-link country-link--ch" href="/barpedia/ch.html">Svizzera - Ordine Avvocati Cantonale</a></li>
+  <li><a class="country-link country-link--es" href="/barpedia/es.html">Spagna - Consejo General de la Abogacía Española</a></li>
+  <li><a class="country-link country-link--de" href="/barpedia/de.html">Germania - Bundesrechtsanwaltskammer</a></li>
+  <li><a class="country-link country-link--it" href="/barpedia/it.html">Italia - Consiglio Nazionale Forense</a></li>
+  <li><a class="country-link country-link--us" href="/barpedia/us.html">USA - State Bar</a></li>
 </ul>
+</nav>
 
 <p><strong>Se non risulta:</strong> non pagare anticipi. Consulta la <a href="/authority/amev-equivalenza-lang-9-EU.html">Scheda Equivalenza AMEV</a> e la <a href="/">Scheda Paese AMEV</a> per denunciare.</p>
 <p><strong>Nota metodologica:</strong> AMEV è marchio informativo di www.amevfirenze.it. Non è un'Autorità di vigilanza né un Ordine professionale. Non certifica avvocati. Rimanda sempre alla fonte ufficiale.</p>
