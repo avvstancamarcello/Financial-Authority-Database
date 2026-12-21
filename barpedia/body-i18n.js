@@ -4,6 +4,16 @@
   var translations = {
     it: {
       countryNav: 'Country', notice: '',
+      pwaTitle: "Installa Bar-pedia",
+      pwaInstructions: "Su iPhone o iPad, apri questa pagina in Safari, tocca Condividi e scegli “Aggiungi alla schermata Home”. Su Android e sui browser desktop supportati, usa il pulsante di installazione o il menu del browser.",
+      pwaButton: "Installa Bar-pedia",
+      pwaInfo: "La pagina e le traduzioni sono disponibili offline dopo la prima apertura; registri ufficiali e collegamenti esterni richiedono Internet. Gli Ordini degli Avvocati possono integrare questa guida nelle proprie app tramite il suo indirizzo web.",
+      pwaStatus: "",
+      pwaRequested: "Installazione avviata nel browser.",
+      pwaCancelled: "Installazione annullata. Puoi riprovare dal menu del browser.",
+      pwaFailed: "Installazione non riuscita. Riprova dal menu del browser.",
+      pwaUnavailable: "La modalità offline non è disponibile. Puoi comunque leggere la guida online.",
+      pwaInstalled: "Bar-pedia installata.",
       disclaimer: '<strong>Bar-pedia</strong> - Pagina esplicativa · non è un Ordine professionale, non certifica avvocati.',
       scam: "Dopo la truffa finanziaria, la vittima viene spesso ricontattata da un sedicente avvocato che mostra l'esca del <strong>recupero dei capitali rubati</strong>. Chiede spese legali anticipate, tasse, sblocco fondi. È la truffa della truffa.",
       steps: "<strong>Prima di pagare, fai l'Effettiva Verifica in 3 passi:</strong>",
@@ -23,6 +33,16 @@ countryHeading: 'CERCA l\'AVVOCATO nel suo PAESE / REGISTRO UFFICIALE (BAR) e VE
     },
     en: {
       countryNav: 'Country', notice: 'Titles, navigation and page text are translated.',
+      pwaTitle: "Install Bar-pedia",
+      pwaInstructions: "On iPhone or iPad, open this page in Safari, tap Share and choose “Add to Home Screen”. On supported Android and desktop browsers, use the install button or the browser menu.",
+      pwaButton: "Install Bar-pedia",
+      pwaInfo: "The page and translations are available offline after the first visit; official registers and external links require an internet connection. Bar associations can integrate this guide into their apps using its web address.",
+      pwaStatus: "",
+      pwaRequested: "Installation requested in your browser.",
+      pwaCancelled: "Installation cancelled. You can try again from the browser menu.",
+      pwaFailed: "Installation failed. Try again from the browser menu.",
+      pwaUnavailable: "Offline mode is unavailable. You can still read the guide online.",
+      pwaInstalled: "Bar-pedia installed.",
       disclaimer: '<strong>Bar-pedia</strong> - Informational page · not a professional bar association and does not certify lawyers.',
       scam: 'After a financial scam, victims are often contacted by a supposed lawyer dangling the promise of <strong>recovering stolen funds</strong>. They demand advance legal fees, taxes or money to release funds. This is the scam after the scam.',
       steps: '<strong>Before paying, carry out the Effective Verification in 3 steps:</strong>',
@@ -42,6 +62,16 @@ countryHeading: 'SEARCH FOR THE LAWYER in their COUNTRY / OFFICIAL REGISTER (BAR
     },
     es: {
       countryNav: 'País', notice: 'Los títulos, la navegación y el texto de la página están traducidos.',
+      pwaTitle: "Instalar Bar-pedia",
+      pwaInstructions: "En iPhone o iPad, abre esta página en Safari, toca Compartir y elige «Añadir a pantalla de inicio». En Android y en los navegadores de escritorio compatibles, usa el botón de instalación o el menú del navegador.",
+      pwaButton: "Instalar Bar-pedia",
+      pwaInfo: "La página y las traducciones estarán disponibles sin conexión tras la primera visita; los registros oficiales y los enlaces externos requieren Internet. Los colegios de abogados pueden integrar esta guía en sus aplicaciones mediante su dirección web.",
+      pwaStatus: "",
+      pwaRequested: "Instalación solicitada en el navegador.",
+      pwaCancelled: "Instalación cancelada. Puedes volver a intentarlo desde el menú del navegador.",
+      pwaFailed: "No se pudo iniciar la instalación. Inténtalo desde el menú del navegador.",
+      pwaUnavailable: "El modo sin conexión no está disponible. Puedes consultar la guía en línea.",
+      pwaInstalled: "Bar-pedia instalada.",
       disclaimer: '<strong>Bar-pedia</strong> - Página informativa · no es un colegio profesional ni certifica abogados.',
       scam: 'Después de una estafa financiera, a menudo vuelven a contactar con la víctima haciéndose pasar por abogados y prometiendo la <strong>recuperación del dinero robado</strong>. Exigen honorarios anticipados, impuestos o pagos para desbloquear fondos. Es la estafa después de la estafa.',
       steps: '<strong>Antes de pagar, realiza la Verificación Efectiva en 3 pasos:</strong>',
@@ -61,6 +91,16 @@ countryHeading: 'BUSCA AL ABOGADO en su PAÍS / REGISTRO OFICIAL (BAR) y VERIFIC
     },
     fr: {
       countryNav: 'Pays', notice: 'Les titres, la navigation et le texte de la page sont traduits.',
+      pwaTitle: "Installer Bar-pedia",
+      pwaInstructions: "Sur iPhone ou iPad, ouvrez cette page dans Safari, touchez Partager puis choisissez « Sur l’écran d’accueil ». Sur Android et les navigateurs de bureau compatibles, utilisez le bouton d’installation ou le menu du navigateur.",
+      pwaButton: "Installer Bar-pedia",
+      pwaInfo: "La page et ses traductions sont disponibles hors ligne après la première visite ; les registres officiels et les liens externes nécessitent une connexion Internet. Les barreaux peuvent intégrer ce guide à leurs applications au moyen de son adresse web.",
+      pwaStatus: "",
+      pwaRequested: "Installation demandée dans le navigateur.",
+      pwaCancelled: "Installation annulée. Vous pouvez réessayer depuis le menu du navigateur.",
+      pwaFailed: "Impossible de lancer l’installation. Réessayez depuis le menu du navigateur.",
+      pwaUnavailable: "Le mode hors ligne est indisponible. Vous pouvez consulter le guide en ligne.",
+      pwaInstalled: "Bar-pedia installée.",
       disclaimer: '<strong>Bar-pedia</strong> - Page informative · ce n\'est pas un ordre professionnel et elle ne certifie pas les avocats.',
       scam: 'Après une fraude financière, la victime est souvent recontactée par un prétendu avocat qui lui promet de <strong>récupérer les capitaux volés</strong>. Il demande des honoraires, des taxes ou des frais de déblocage à l\'avance. C\'est l\'arnaque après l\'arnaque.',
       steps: '<strong>Avant de payer, effectuez la Vérification Effective en 3 étapes :</strong>',
@@ -80,6 +120,16 @@ countryHeading: 'CHERCHEZ l’AVOCAT dans son PAYS / REGISTRE OFFICIEL (BAR) et 
     },
     de: {
       countryNav: 'Land', notice: 'Überschriften, Navigation und Seitentext sind übersetzt.',
+      pwaTitle: "Bar-pedia installieren",
+      pwaInstructions: "Öffnen Sie diese Seite auf iPhone oder iPad in Safari, tippen Sie auf „Teilen“ und wählen Sie „Zum Home-Bildschirm“. Nutzen Sie auf Android und unterstützten Desktop-Browsern die Installationsschaltfläche oder das Browsermenü.",
+      pwaButton: "Bar-pedia installieren",
+      pwaInfo: "Die Seite und ihre Übersetzungen sind nach dem ersten Aufruf offline verfügbar; offizielle Register und externe Links benötigen eine Internetverbindung. Anwaltskammern können diesen Leitfaden über seine Webadresse in ihre Apps integrieren.",
+      pwaStatus: "",
+      pwaRequested: "Installation im Browser angefordert.",
+      pwaCancelled: "Installation abgebrochen. Sie können es über das Browsermenü erneut versuchen.",
+      pwaFailed: "Installation konnte nicht gestartet werden. Versuchen Sie es über das Browsermenü erneut.",
+      pwaUnavailable: "Der Offline-Modus ist nicht verfügbar. Sie können den Leitfaden weiterhin online lesen.",
+      pwaInstalled: "Bar-pedia installiert.",
       disclaimer: '<strong>Bar-pedia</strong> - Informationsseite · keine Berufskammer und keine Zertifizierung von Anwälten.',
       scam: 'Nach einem Finanzbetrug wird das Opfer oft von einem angeblichen Anwalt erneut kontaktiert, der die <strong>Rückholung gestohlener Gelder</strong> verspricht. Dafür verlangt er Vorschüsse, Steuern oder Gebühren zur Freigabe von Geldern. Das ist der Betrug nach dem Betrug.',
       steps: '<strong>Prüfen Sie vor einer Zahlung in 3 Schritten:</strong>',
@@ -99,6 +149,16 @@ countryHeading: 'SUCHEN SIE den ANWALT in seinem LAND / OFFIZIELLES REGISTER (BA
     },
     pt: {
       countryNav: 'País', notice: 'Os títulos, a navegação e o texto da página estão traduzidos.',
+      pwaTitle: "Instalar Bar-pedia",
+      pwaInstructions: "No iPhone ou iPad, abra esta página no Safari, toque em Partilhar e escolha «Adicionar ao ecrã principal». No Android e nos navegadores de computador compatíveis, use o botão de instalação ou o menu do navegador.",
+      pwaButton: "Instalar Bar-pedia",
+      pwaInfo: "A página e as traduções ficam disponíveis offline após a primeira visita; os registos oficiais e as ligações externas requerem Internet. As Ordens dos Advogados podem integrar este guia nas suas aplicações através do respetivo endereço web.",
+      pwaStatus: "",
+      pwaRequested: "Instalação solicitada no navegador.",
+      pwaCancelled: "Instalação cancelada. Pode tentar novamente no menu do navegador.",
+      pwaFailed: "Não foi possível iniciar a instalação. Tente novamente no menu do navegador.",
+      pwaUnavailable: "O modo offline não está disponível. Ainda pode consultar o guia online.",
+      pwaInstalled: "Bar-pedia instalada.",
       disclaimer: '<strong>Bar-pedia</strong> - Página informativa · não é uma ordem profissional nem certifica advogados.',
       scam: 'Após uma fraude financeira, a vítima é muitas vezes contactada por um suposto advogado que promete a <strong>recuperação do dinheiro roubado</strong>. São exigidos honorários antecipados, impostos ou pagamentos para desbloquear fundos. É o golpe depois do golpe.',
       steps: '<strong>Antes de pagar, faça a Verificação Efetiva em 3 passos:</strong>',
@@ -118,6 +178,16 @@ countryHeading: 'PESQUISE O ADVOGADO no seu PAÍS / REGISTO OFICIAL (BAR) e VERI
     },
     nl: {
       countryNav: 'Land', notice: 'Koppen, navigatie en tekst van de pagina zijn vertaald.',
+      pwaTitle: "Bar-pedia installeren",
+      pwaInstructions: "Open deze pagina op iPhone of iPad in Safari, tik op Deel en kies ‘Zet op beginscherm’. Gebruik op Android en ondersteunde desktopbrowsers de installatieknop of het browsermenu.",
+      pwaButton: "Bar-pedia installeren",
+      pwaInfo: "De pagina en vertalingen zijn na het eerste bezoek offline beschikbaar; officiële registers en externe links vereisen internet. Ordes van Advocaten kunnen deze gids via het webadres in hun apps integreren.",
+      pwaStatus: "",
+      pwaRequested: "Installatie aangevraagd in de browser.",
+      pwaCancelled: "Installatie geannuleerd. U kunt het opnieuw proberen via het browsermenu.",
+      pwaFailed: "Installatie kon niet worden gestart. Probeer het opnieuw via het browsermenu.",
+      pwaUnavailable: "Offlinegebruik is niet beschikbaar. U kunt de gids wel online raadplegen.",
+      pwaInstalled: "Bar-pedia geïnstalleerd.",
       disclaimer: '<strong>Bar-pedia</strong> - Informatieve pagina · geen beroepsorde en geen certificering van advocaten.',
       scam: 'Na financiële fraude wordt het slachtoffer vaak opnieuw benaderd door een zogenaamde advocaat die belooft het <strong>gestolen geld terug te halen</strong>. Er worden vooraf juridische kosten, belastingen of vrijgavekosten geëist. Dat is de oplichting na de oplichting.',
       steps: '<strong>Voer vóór betaling de Effectieve Verificatie uit in 3 stappen:</strong>',
@@ -137,6 +207,16 @@ countryHeading: 'ZOEK DE ADVOCAAT in uw LAND / OFFICIEEL REGISTER (BALIE) en CON
     },
     pl: {
       countryNav: 'Kraj', notice: 'Przetłumaczono nagłówki, nawigację i tekst strony.',
+      pwaTitle: "Zainstaluj Bar-pedię",
+      pwaInstructions: "Na iPhonie lub iPadzie otwórz tę stronę w Safari, wybierz Udostępnij, a następnie „Do ekranu początkowego”. Na Androidzie i obsługiwanych przeglądarkach komputerowych użyj przycisku instalacji lub menu przeglądarki.",
+      pwaButton: "Zainstaluj Bar-pedię",
+      pwaInfo: "Strona i tłumaczenia będą dostępne offline po pierwszej wizycie; oficjalne rejestry i linki zewnętrzne wymagają Internetu. Okręgowe izby adwokackie mogą zintegrować ten przewodnik ze swoimi aplikacjami za pomocą jego adresu internetowego.",
+      pwaStatus: "",
+      pwaRequested: "Zażądano instalacji w przeglądarce.",
+      pwaCancelled: "Anulowano instalację. Możesz ponowić próbę z menu przeglądarki.",
+      pwaFailed: "Nie udało się rozpocząć instalacji. Spróbuj ponownie z menu przeglądarki.",
+      pwaUnavailable: "Tryb offline jest niedostępny. Z przewodnika można korzystać online.",
+      pwaInstalled: "Zainstalowano Bar-pedię.",
       disclaimer: '<strong>Bar-pedia</strong> - Strona informacyjna · nie jest samorządem zawodowym i nie certyfikuje prawników.',
       scam: 'Po oszustwie finansowym ofiara jest często ponownie kontaktowana przez rzekomego prawnika, który obiecuje <strong>odzyskanie skradzionych środków</strong>. Żąda z góry opłat prawnych, podatków lub pieniędzy za odblokowanie środków. To oszustwo po oszustwie.',
       steps: '<strong>Przed zapłatą przeprowadź Skuteczną Weryfikację w 3 krokach:</strong>',
@@ -156,6 +236,16 @@ countryHeading: 'WYSZUKAJ PRAWNIKA w jego KRAJU / OFICJALNY REJESTR (BAR) i ZWER
     },
     ro: {
       countryNav: 'Țară', notice: 'Titlurile, navigarea și textul paginii sunt traduse.',
+      pwaTitle: "Instalează Bar-pedia",
+      pwaInstructions: "Pe iPhone sau iPad, deschide această pagină în Safari, apasă Partajare și alege „Adăugați la ecranul principal”. Pe Android și în browserele desktop compatibile, folosește butonul de instalare sau meniul browserului.",
+      pwaButton: "Instalează Bar-pedia",
+      pwaInfo: "Pagina și traducerile sunt disponibile offline după prima vizită; registrele oficiale și linkurile externe necesită Internet. Barourile pot integra acest ghid în aplicațiile proprii folosind adresa web a paginii.",
+      pwaStatus: "",
+      pwaRequested: "Instalare solicitată în browser.",
+      pwaCancelled: "Instalare anulată. Poți încerca din nou din meniul browserului.",
+      pwaFailed: "Instalarea nu a putut fi pornită. Încearcă din nou din meniul browserului.",
+      pwaUnavailable: "Modul offline nu este disponibil. Poți consulta ghidul online.",
+      pwaInstalled: "Bar-pedia a fost instalată.",
       disclaimer: '<strong>Bar-pedia</strong> - Pagină informativă · nu este un ordin profesional și nu certifică avocați.',
       scam: 'După o fraudă financiară, victima este adesea contactată din nou de un presupus avocat care promite <strong>recuperarea banilor furați</strong>. Acesta cere în avans onorarii, taxe sau bani pentru deblocarea fondurilor. Este escrocheria de după escrocherie.',
       steps: '<strong>Înainte de plată, efectuează Verificarea Efectivă în 3 pași:</strong>',
@@ -190,9 +280,16 @@ countryHeading: 'CAUTĂ AVOCATUL în ȚARA sa / REGISTRU OFICIAL (BAR) și VERIF
       notice.textContent = strings.notice;
       notice.hidden = !strings.notice;
     }
+    var pwaStatus = document.getElementById('barpedia-install-status');
+    if (pwaStatus) {
+      var state = pwaStatus.getAttribute('data-pwa-status');
+      var key = state ? 'pwa' + state.charAt(0).toUpperCase() + state.slice(1) : 'pwaStatus';
+      pwaStatus.textContent = strings[key] || '';
+    }
   }
 
   apply(document.documentElement.lang || 'en');
+  window.addEventListener('barpedia:pwa-status', function () { apply(document.documentElement.lang || 'en'); });
   document.querySelectorAll('.language-switcher button').forEach(function (button) {
     button.addEventListener('click', function () {
       window.setTimeout(function () { apply(document.documentElement.lang || 'en'); }, 0);
