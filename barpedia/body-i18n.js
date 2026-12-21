@@ -3,7 +3,7 @@
 
   var translations = {
     it: {
-      countryNav: 'Chi Siamo', notice: '',
+      countryNav: 'Country', notice: '',
       disclaimer: '<strong>Bar-pedia</strong> - Pagina esplicativa · non è un Ordine professionale, non certifica avvocati.',
       scam: "Dopo la truffa finanziaria, la vittima viene spesso ricontattata da un sedicente avvocato che mostra l'esca del <strong>recupero dei capitali rubati</strong>. Chiede spese legali anticipate, tasse, sblocco fondi. È la truffa della truffa.",
       steps: "<strong>Prima di pagare, fai l'Effettiva Verifica in 3 passi:</strong>",
@@ -20,7 +20,7 @@
       footer: '<a href="/">Torna alla pagina iniziale AMEV</a> | <a href="/#countries-section">Financial Authority Database - Autorità Finanziarie</a>'
     },
     en: {
-      countryNav: 'About Us', notice: 'Titles, navigation and page text are translated.',
+      countryNav: 'Country', notice: 'Titles, navigation and page text are translated.',
       disclaimer: '<strong>Bar-pedia</strong> - Informational page · not a professional bar association and does not certify lawyers.',
       scam: 'After a financial scam, victims are often contacted by a supposed lawyer dangling the promise of <strong>recovering stolen funds</strong>. They demand advance legal fees, taxes or money to release funds. This is the scam after the scam.',
       steps: '<strong>Before paying, carry out the Effective Verification in 3 steps:</strong>',
@@ -37,7 +37,7 @@
       footer: '<a href="/">Back to the AMEV home page</a> | <a href="/#countries-section">Financial Authority Database - Financial Authorities</a>'
     },
     es: {
-      countryNav: 'Quiénes somos', notice: 'Los títulos, la navegación y el texto de la página están traducidos.',
+      countryNav: 'País', notice: 'Los títulos, la navegación y el texto de la página están traducidos.',
       disclaimer: '<strong>Bar-pedia</strong> - Página informativa · no es un colegio profesional ni certifica abogados.',
       scam: 'Después de una estafa financiera, a menudo vuelven a contactar con la víctima haciéndose pasar por abogados y prometiendo la <strong>recuperación del dinero robado</strong>. Exigen honorarios anticipados, impuestos o pagos para desbloquear fondos. Es la estafa después de la estafa.',
       steps: '<strong>Antes de pagar, realiza la Verificación Efectiva en 3 pasos:</strong>',
@@ -54,7 +54,7 @@
       footer: '<a href="/">Volver a la página de inicio de AMEV</a> | <a href="/#countries-section">Financial Authority Database - Autoridades financieras</a>'
     },
     fr: {
-      countryNav: 'Qui sommes-nous', notice: 'Les titres, la navigation et le texte de la page sont traduits.',
+      countryNav: 'Pays', notice: 'Les titres, la navigation et le texte de la page sont traduits.',
       disclaimer: '<strong>Bar-pedia</strong> - Page informative · ce n\'est pas un ordre professionnel et elle ne certifie pas les avocats.',
       scam: 'Après une fraude financière, la victime est souvent recontactée par un prétendu avocat qui lui promet de <strong>récupérer les capitaux volés</strong>. Il demande des honoraires, des taxes ou des frais de déblocage à l\'avance. C\'est l\'arnaque après l\'arnaque.',
       steps: '<strong>Avant de payer, effectuez la Vérification Effective en 3 étapes :</strong>',
@@ -71,7 +71,7 @@
       footer: '<a href="/">Retour à la page d’accueil AMEV</a> | <a href="/#countries-section">Financial Authority Database - Autorités financières</a>'
     },
     de: {
-      countryNav: 'Über uns', notice: 'Überschriften, Navigation und Seitentext sind übersetzt.',
+      countryNav: 'Land', notice: 'Überschriften, Navigation und Seitentext sind übersetzt.',
       disclaimer: '<strong>Bar-pedia</strong> - Informationsseite · keine Berufskammer und keine Zertifizierung von Anwälten.',
       scam: 'Nach einem Finanzbetrug wird das Opfer oft von einem angeblichen Anwalt erneut kontaktiert, der die <strong>Rückholung gestohlener Gelder</strong> verspricht. Dafür verlangt er Vorschüsse, Steuern oder Gebühren zur Freigabe von Geldern. Das ist der Betrug nach dem Betrug.',
       steps: '<strong>Prüfen Sie vor einer Zahlung in 3 Schritten:</strong>',
@@ -88,7 +88,7 @@
       footer: '<a href="/">Zurück zur AMEV-Startseite</a> | <a href="/#countries-section">Financial Authority Database - Finanzaufsichtsbehörden</a>'
     },
     pt: {
-      countryNav: 'Quem Somos', notice: 'Os títulos, a navegação e o texto da página estão traduzidos.',
+      countryNav: 'País', notice: 'Os títulos, a navegação e o texto da página estão traduzidos.',
       disclaimer: '<strong>Bar-pedia</strong> - Página informativa · não é uma ordem profissional nem certifica advogados.',
       scam: 'Após uma fraude financeira, a vítima é muitas vezes contactada por um suposto advogado que promete a <strong>recuperação do dinheiro roubado</strong>. São exigidos honorários antecipados, impostos ou pagamentos para desbloquear fundos. É o golpe depois do golpe.',
       steps: '<strong>Antes de pagar, faça a Verificação Efetiva em 3 passos:</strong>',
@@ -105,7 +105,7 @@
       footer: '<a href="/">Voltar à página inicial da AMEV</a> | <a href="/#countries-section">Financial Authority Database - Autoridades financeiras</a>'
     },
     nl: {
-      countryNav: 'Over ons', notice: 'Koppen, navigatie en tekst van de pagina zijn vertaald.',
+      countryNav: 'Land', notice: 'Koppen, navigatie en tekst van de pagina zijn vertaald.',
       disclaimer: '<strong>Bar-pedia</strong> - Informatieve pagina · geen beroepsorde en geen certificering van advocaten.',
       scam: 'Na financiële fraude wordt het slachtoffer vaak opnieuw benaderd door een zogenaamde advocaat die belooft het <strong>gestolen geld terug te halen</strong>. Er worden vooraf juridische kosten, belastingen of vrijgavekosten geëist. Dat is de oplichting na de oplichting.',
       steps: '<strong>Voer vóór betaling de Effectieve Verificatie uit in 3 stappen:</strong>',
@@ -122,7 +122,7 @@
       footer: '<a href="/">Terug naar de AMEV-startpagina</a> | <a href="/#countries-section">Financial Authority Database - Financiële toezichthouders</a>'
     },
     pl: {
-      countryNav: 'O nas', notice: 'Przetłumaczono nagłówki, nawigację i tekst strony.',
+      countryNav: 'Kraj', notice: 'Przetłumaczono nagłówki, nawigację i tekst strony.',
       disclaimer: '<strong>Bar-pedia</strong> - Strona informacyjna · nie jest samorządem zawodowym i nie certyfikuje prawników.',
       scam: 'Po oszustwie finansowym ofiara jest często ponownie kontaktowana przez rzekomego prawnika, który obiecuje <strong>odzyskanie skradzionych środków</strong>. Żąda z góry opłat prawnych, podatków lub pieniędzy za odblokowanie środków. To oszustwo po oszustwie.',
       steps: '<strong>Przed zapłatą przeprowadź Skuteczną Weryfikację w 3 krokach:</strong>',
@@ -139,7 +139,7 @@
       footer: '<a href="/">Powrót do strony głównej AMEV</a> | <a href="/#countries-section">Financial Authority Database - Organy nadzoru finansowego</a>'
     },
     ro: {
-      countryNav: 'Despre noi', notice: 'Titlurile, navigarea și textul paginii sunt traduse.',
+      countryNav: 'Țară', notice: 'Titlurile, navigarea și textul paginii sunt traduse.',
       disclaimer: '<strong>Bar-pedia</strong> - Pagină informativă · nu este un ordin profesional și nu certifică avocați.',
       scam: 'După o fraudă financiară, victima este adesea contactată din nou de un presupus avocat care promite <strong>recuperarea banilor furați</strong>. Acesta cere în avans onorarii, taxe sau bani pentru deblocarea fondurilor. Este escrocheria de după escrocherie.',
       steps: '<strong>Înainte de plată, efectuează Verificarea Efectivă în 3 pași:</strong>',
