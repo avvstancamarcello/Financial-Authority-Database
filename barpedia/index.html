@@ -49,7 +49,8 @@ body { margin: 0; min-height: 100vh; padding: 28px 16px 48px; }
 .language-switcher button:hover { transform: translateY(-2px); box-shadow: 0 5px 12px rgba(63, 45, 31, .2); }
 .language-switcher button:focus-visible { outline: 3px solid #6c4a24; outline-offset: 3px; }
 .language-switcher button[aria-pressed="true"] { box-shadow: inset 0 0 0 2px #f4d47d, 0 2px 5px rgba(63, 45, 31, .16); }
-.language-flag { order: 1; font-size: 1.45rem; line-height: 1; }
+.language-flag { order: 1; display: inline-flex; line-height: 1; }
+.language-flag svg { display: block; width: 28px; height: 19px; border-radius: 2px; box-shadow: 0 0 0 1px rgba(0, 0, 0, .18); }
 .language-button--it { background: #18764b; }
 .language-button--en { background: #315a82; }
 .language-button--es { background: #a53632; }
@@ -103,17 +104,8 @@ a:hover { color: #4b2b16; }
   box-shadow: 0 2px 5px rgba(63, 45, 31, .08);
   transition: transform .18s ease, box-shadow .18s ease, background .18s ease;
 }
-.country-link::before {
-  flex: 0 0 auto;
-  font-size: 1.55rem;
-  line-height: 1;
-}
-.country-link--uk::before { content: "🇬🇧"; }
-.country-link--ch::before { content: "🇨🇭"; }
-.country-link--es::before { content: "🇪🇸"; }
-.country-link--de::before { content: "🇩🇪"; }
-.country-link--it::before { content: "🇮🇹"; }
-.country-link--us::before { content: "🇺🇸"; }
+.country-flag { display: inline-flex; flex: 0 0 auto; line-height: 1; }
+.country-flag svg { display: block; width: 30px; height: 20px; border-radius: 2px; box-shadow: 0 0 0 1px rgba(0, 0, 0, .18); }
 .country-link:hover {
   transform: translateY(-2px);
   background: #fff7e8;
@@ -144,12 +136,12 @@ a:hover { color: #4b2b16; }
 <p>Scegli il Paese. Verrai rimandato alla fonte ufficiale, non a una nostra certificazione.</p>
 <nav aria-label="Country">
 <ul class="country-grid">
-  <li><a class="country-link country-link--uk" href="/barpedia/uk.html">Regno Unito - Bar Council / Solicitors Regulation Authority</a></li>
-  <li><a class="country-link country-link--ch" href="/barpedia/ch.html">Svizzera - Ordine Avvocati Cantonale</a></li>
-  <li><a class="country-link country-link--es" href="/barpedia/es.html">Spagna - Consejo General de la Abogacía Española</a></li>
-  <li><a class="country-link country-link--de" href="/barpedia/de.html">Germania - Bundesrechtsanwaltskammer</a></li>
-  <li><a class="country-link country-link--it" href="/barpedia/it.html">Italia - Consiglio Nazionale Forense</a></li>
-  <li><a class="country-link country-link--us" href="/barpedia/us.html">USA - State Bar</a></li>
+  <li><a class="country-link" href="/barpedia/uk.html"><span class="country-flag" aria-hidden="true"><svg viewBox="0 0 36 24" xmlns="http://www.w3.org/2000/svg"><path fill="#012169" d="M0 0h36v24H0z"/><path stroke="#fff" stroke-width="6" d="m0 0 36 24M36 0 0 24"/><path stroke="#c8102e" stroke-width="2.5" d="m0 0 36 24M36 0 0 24"/><path stroke="#fff" stroke-width="10" d="M18 0v24M0 12h36"/><path stroke="#c8102e" stroke-width="5" d="M18 0v24M0 12h36"/></svg></span>Regno Unito - Bar Council / Solicitors Regulation Authority</a></li>
+  <li><a class="country-link" href="/barpedia/ch.html"><span class="country-flag" aria-hidden="true"><svg viewBox="0 0 36 24" xmlns="http://www.w3.org/2000/svg"><path fill="#d52b1e" d="M0 0h36v24H0z"/><path fill="#fff" d="M15 4h6v5h5v6h-5v5h-6v-5h-5V9h5z"/></svg></span>Svizzera - Ordine Avvocati Cantonale</a></li>
+  <li><a class="country-link" href="/barpedia/es.html"><span class="country-flag" aria-hidden="true"><svg viewBox="0 0 36 24" xmlns="http://www.w3.org/2000/svg"><path fill="#aa151b" d="M0 0h36v24H0z"/><path fill="#f1bf00" d="M0 6h36v12H0z"/></svg></span>Spagna - Consejo General de la Abogacía Española</a></li>
+  <li><a class="country-link" href="/barpedia/de.html"><span class="country-flag" aria-hidden="true"><svg viewBox="0 0 36 24" xmlns="http://www.w3.org/2000/svg"><path d="M0 0h36v8H0z"/><path fill="#d00" d="M0 8h36v8H0z"/><path fill="#ffce00" d="M0 16h36v8H0z"/></svg></span>Germania - Bundesrechtsanwaltskammer</a></li>
+  <li><a class="country-link" href="/barpedia/it.html"><span class="country-flag" aria-hidden="true"><svg viewBox="0 0 36 24" xmlns="http://www.w3.org/2000/svg"><path fill="#009246" d="M0 0h12v24H0z"/><path fill="#fff" d="M12 0h12v24H12z"/><path fill="#ce2b37" d="M24 0h12v24H24z"/></svg></span>Italia - Consiglio Nazionale Forense</a></li>
+  <li><a class="country-link" href="/barpedia/us.html"><span class="country-flag" aria-hidden="true"><svg viewBox="0 0 36 24" xmlns="http://www.w3.org/2000/svg"><path fill="#fff" d="M0 0h36v24H0z"/><path fill="#b22234" d="M0 0h36v2H0zm0 4h36v2H0zm0 4h36v2H0zm0 4h36v2H0zm0 4h36v2H0zm0 4h36v2H0z"/><path fill="#3c3b6e" d="M0 0h16v13H0z"/><g fill="#fff"><circle cx="3" cy="3" r=".8"/><circle cx="8" cy="3" r=".8"/><circle cx="13" cy="3" r=".8"/><circle cx="5.5" cy="6" r=".8"/><circle cx="10.5" cy="6" r=".8"/><circle cx="3" cy="9" r=".8"/><circle cx="8" cy="9" r=".8"/><circle cx="13" cy="9" r=".8"/></g></svg></span>USA - State Bar</a></li>
 </ul>
 </nav>
 

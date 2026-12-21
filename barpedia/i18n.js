@@ -202,8 +202,15 @@
   bar.setAttribute('aria-label', 'Language');
   var buttons = {};
   var FLAGS = {
-    it: '🇮🇹', en: '🇬🇧', es: '🇪🇸', fr: '🇫🇷', de: '🇩🇪',
-    pt: '🇵🇹', nl: '🇳🇱', pl: '🇵🇱', ro: '🇷🇴'
+    it: '<svg viewBox="0 0 36 24" xmlns="http://www.w3.org/2000/svg"><path fill="#009246" d="M0 0h12v24H0z"/><path fill="#fff" d="M12 0h12v24H12z"/><path fill="#ce2b37" d="M24 0h12v24H24z"/></svg>',
+    en: '<svg viewBox="0 0 36 24" xmlns="http://www.w3.org/2000/svg"><path fill="#012169" d="M0 0h36v24H0z"/><path stroke="#fff" stroke-width="6" d="m0 0 36 24M36 0 0 24"/><path stroke="#c8102e" stroke-width="2.5" d="m0 0 36 24M36 0 0 24"/><path stroke="#fff" stroke-width="10" d="M18 0v24M0 12h36"/><path stroke="#c8102e" stroke-width="5" d="M18 0v24M0 12h36"/></svg>',
+    es: '<svg viewBox="0 0 36 24" xmlns="http://www.w3.org/2000/svg"><path fill="#aa151b" d="M0 0h36v24H0z"/><path fill="#f1bf00" d="M0 6h36v12H0z"/></svg>',
+    fr: '<svg viewBox="0 0 36 24" xmlns="http://www.w3.org/2000/svg"><path fill="#0055a4" d="M0 0h12v24H0z"/><path fill="#fff" d="M12 0h12v24H12z"/><path fill="#ef4135" d="M24 0h12v24H24z"/></svg>',
+    de: '<svg viewBox="0 0 36 24" xmlns="http://www.w3.org/2000/svg"><path d="M0 0h36v8H0z"/><path fill="#d00" d="M0 8h36v8H0z"/><path fill="#ffce00" d="M0 16h36v8H0z"/></svg>',
+    pt: '<svg viewBox="0 0 36 24" xmlns="http://www.w3.org/2000/svg"><path fill="#006600" d="M0 0h14v24H0z"/><path fill="#ff0000" d="M14 0h22v24H14z"/><circle cx="14" cy="12" r="4" fill="#ffcc00"/><circle cx="14" cy="12" r="2.4" fill="#fff"/></svg>',
+    nl: '<svg viewBox="0 0 36 24" xmlns="http://www.w3.org/2000/svg"><path fill="#ae1c28" d="M0 0h36v8H0z"/><path fill="#fff" d="M0 8h36v8H0z"/><path fill="#21468b" d="M0 16h36v8H0z"/></svg>',
+    pl: '<svg viewBox="0 0 36 24" xmlns="http://www.w3.org/2000/svg"><path fill="#fff" d="M0 0h36v12H0z"/><path fill="#dc143c" d="M0 12h36v12H0z"/></svg>',
+    ro: '<svg viewBox="0 0 36 24" xmlns="http://www.w3.org/2000/svg"><path fill="#002b7f" d="M0 0h12v24H0z"/><path fill="#fcd116" d="M12 0h12v24H12z"/><path fill="#ce1126" d="M24 0h12v24H24z"/></svg>'
   };
 
   function addButton(code, label) {
@@ -215,7 +222,7 @@
     var flag = document.createElement('span');
     flag.className = 'language-flag';
     flag.setAttribute('aria-hidden', 'true');
-    flag.textContent = FLAGS[code];
+    flag.innerHTML = FLAGS[code];
     var name = document.createElement('span');
     name.textContent = label;
     b.appendChild(flag);
