@@ -119,7 +119,7 @@
       stepM: '<strong>M - Wereldwijd:</strong> In welk land zegt de persoon te werken? Londen, Zürich, Madrid, Dubai?',
       stepEV: '<strong>E + V - Effectieve verificatie:</strong> Zoek de naam via de directe link naar het officiële advocatenregister van het land. Staat de persoon er niet in, dan is die daar niet als advocaat geregistreerd.',
       countryIntro: 'Kies een land. U wordt doorgestuurd naar de officiële bron, niet naar een certificering van ons.',
-      countryHeading: 'ZOEK de ADVOCaat in zijn of haar LAND / OFFICIEEL REGISTER (BAR) en VERIFIËER',
+      countryHeading: 'ZOEK DE ADVOCAAT in uw LAND / OFFICIEEL REGISTER (BALIE) en CONTROLEER',
       countryUK: 'Verenigd Koninkrijk - Bar Council / Solicitors Regulation Authority', countryCH: 'Zwitserland - Kantonnale Orde van Advocaten',
       countryES: 'Spanje - Algemene Raad van de Spaanse Advocatuur', countryDE: 'Duitsland - Federale Orde van Advocaten',
       countryIT: 'Italië - Nationale Orde van Advocaten', countryUS: 'VS - Orde van Advocaten per staat',
