@@ -99,7 +99,7 @@
       footer: '<a href="/">Voltar à página inicial da AMEV</a> | <a href="/#countries-section">Financial Authority Database - Autoridades financeiras</a>'
     },
     nl: {
-      countryNav: 'Land', notice: 'Koppen, navigatie en pagin tekst zijn vertaald.',
+      countryNav: 'Land', notice: 'Koppen, navigatie en tekst van de pagina zijn vertaald.',
       disclaimer: '<strong>Bar-pedia</strong> - Informatieve pagina · geen beroepsorde en geen certificering van advocaten.',
       scam: 'Na financiële fraude wordt het slachtoffer vaak opnieuw benaderd door een zogenaamde advocaat die belooft het <strong>gestolen geld terug te halen</strong>. Er worden vooraf juridische kosten, belastingen of vrijgavekosten geëist. Dat is de oplichting na de oplichting.',
       steps: '<strong>Voer vóór betaling de Effectieve Verificatie uit in 3 stappen:</strong>',
