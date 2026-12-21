@@ -15,7 +15,7 @@
       equiv: 'AMEV Equivalence page', paese: 'AMEV country page',
       method: 'AMEV methodological note', todo: 'What to do if the lawyer is not listed',
       todoContacts: 'What to do if the lawyer is not listed, or the contacts do not match',
-      perCountry: 'Verification by country – official Bar / Register',
+      perCountry: "SEARCH FOR THE LAWYER in their COUNTRY / OFFICIAL REGISTER (BAR) AND VERIFY",
       fifty: 'The 50 US States – where all the links are',
       grid: 'Go to the grid – Financial Authority Database – 50 US States →',
       brand: 'AMEV – Lawyers Worldwide Effective Verification',
@@ -32,7 +32,7 @@
       equiv: 'Página de equivalencia AMEV', paese: 'Ficha país AMEV',
       method: 'Nota metodológica AMEV', todo: 'Qué hacer si el abogado no figura',
       todoContacts: 'Qué hacer si el abogado no figura o los contactos no coinciden',
-      perCountry: 'Verificación por país – Colegio / Registro oficial',
+      perCountry: "BUSCA AL ABOGADO en su PAÍS / REGISTRO OFICIAL (BAR) y VERIFICA",
       fifty: 'Los 50 Estados de EE. UU. – dónde están todos los enlaces',
       grid: 'Ir a la cuadrícula – Financial Authority Database – 50 Estados de EE. UU. →',
       brand: 'AMEV – Abogados en el Mundo Verificación Efectiva',
@@ -49,7 +49,7 @@
       equiv: "Page d'équivalence AMEV", paese: 'Fiche pays AMEV',
       method: 'Note méthodologique AMEV', todo: "Que faire si l'avocat n'apparaît pas",
       todoContacts: "Que faire si l'avocat n'apparaît pas ou si les coordonnées ne correspondent pas",
-      perCountry: 'Vérification par pays – Barreau / registre officiel',
+      perCountry: "CHERCHEZ l’AVOCAT dans son PAYS / REGISTRE OFFICIEL (BAR) et VÉRIFIEZ",
       fifty: 'Les 50 États américains – où trouver tous les liens',
       grid: 'Aller à la grille – Financial Authority Database – 50 États américains →',
       brand: 'AMEV – Avocats dans le Monde Vérification Effective',
@@ -66,7 +66,7 @@
       equiv: 'AMEV-Äquivalenzseite', paese: 'AMEV-Länderseite',
       method: 'Methodischer Hinweis AMEV', todo: 'Was tun, wenn der Anwalt nicht aufgeführt ist',
       todoContacts: 'Was tun, wenn der Anwalt nicht aufgeführt ist oder die Kontaktdaten nicht übereinstimmen',
-      perCountry: 'Prüfung nach Land – offizielle Kammer / Verzeichnis',
+      perCountry: "SUCHEN SIE den ANWALT in seinem LAND / OFFIZIELLES REGISTER (BAR) und PRÜFEN SIE",
       fifty: 'Die 50 US-Bundesstaaten – wo alle Links zu finden sind',
       grid: 'Zum Raster – Financial Authority Database – 50 US-Bundesstaaten →',
       brand: 'AMEV – Anwälte weltweit Effektive Verifizierung',
@@ -83,7 +83,7 @@
       equiv: 'Página de equivalência AMEV', paese: 'Ficha do país AMEV',
       method: 'Nota metodológica AMEV', todo: 'O que fazer se o advogado não constar',
       todoContacts: 'O que fazer se o advogado não constar ou os contactos não coincidirem',
-      perCountry: 'Verificação por país – Ordem / registo oficial',
+      perCountry: "PESQUISE O ADVOGADO no seu PAÍS / REGISTO OFICIAL (BAR) e VERIFIQUE",
       fifty: 'Os 50 Estados dos EUA – onde estão todos os links',
       grid: 'Ir para a grelha – Financial Authority Database – 50 Estados dos EUA →',
       brand: 'AMEV – Advogados no Mundo Verificação Efetiva',
@@ -100,7 +100,7 @@
       equiv: 'AMEV-equivalentiepagina', paese: 'AMEV-landenpagina',
       method: 'Methodologische noot AMEV', todo: 'Wat te doen als de advocaat niet vermeld staat',
       todoContacts: 'Wat te doen als de advocaat niet vermeld staat of de contactgegevens niet kloppen',
-      perCountry: 'Verificatie per land – officiële balie / register',
+      perCountry: "ZOEK de ADVOCaat in zijn of haar LAND / OFFICIEEL REGISTER (BAR) en VERIFIËER",
       fifty: 'De 50 Amerikaanse staten – waar alle links staan',
       grid: 'Naar het raster – Financial Authority Database – 50 Amerikaanse staten →',
       brand: 'AMEV – Advocaten wereldwijd Effectieve Verificatie',
@@ -117,7 +117,7 @@
       equiv: 'Strona równoważności AMEV', paese: 'Strona kraju AMEV',
       method: 'Nota metodologiczna AMEV', todo: 'Co zrobić, jeśli adwokat nie figuruje w rejestrze',
       todoContacts: 'Co zrobić, jeśli adwokat nie figuruje w rejestrze lub dane kontaktowe się nie zgadzają',
-      perCountry: 'Weryfikacja według kraju – oficjalna izba / rejestr',
+      perCountry: "WYSZUKAJ PRAWNIKA w jego KRAJU / OFICJALNY REJESTR (BAR) i ZWERYFIKUJ",
       fifty: '50 stanów USA – gdzie są wszystkie linki',
       grid: 'Przejdź do siatki – Financial Authority Database – 50 stanów USA →',
       brand: 'AMEV – Prawnicy na Świecie Skuteczna Weryfikacja',
@@ -134,7 +134,7 @@
       equiv: 'Pagina de echivalență AMEV', paese: 'Pagina de țară AMEV',
       method: 'Notă metodologică AMEV', todo: 'Ce să faci dacă avocatul nu apare în registru',
       todoContacts: 'Ce să faci dacă avocatul nu apare în registru sau datele de contact nu coincid',
-      perCountry: 'Verificare pe țară – barou / registru oficial',
+      perCountry: "CAUTĂ AVOCATUL în ȚARA sa / REGISTRU OFICIAL (BAR) și VERIFICĂ",
       fifty: 'Cele 50 de state SUA – unde găsești toate linkurile',
       grid: 'Mergi la grilă – Financial Authority Database – 50 de state SUA →',
       brand: 'AMEV – Avocați în Lume Verificare Efectivă',
@@ -167,7 +167,7 @@
     if (src === 'Nota metodologica AMEV') return L.method;
     if (src === 'Cosa fare se non risulta') return L.todo;
     if (src === 'Cosa fare se non risulta, o se i contatti non coincidono') return L.todoContacts;
-    if (src === 'Verifica per Paese - Bar / Albo Ufficiale') return L.perCountry;
+    if (src === 'CERCA l\'AVVOCATO nel suo PAESE / REGISTRO UFFICIALE (BAR) e VERIFICA') return L.perCountry;
     if (src === 'I 50 Stati USA - Dove sono tutti i link') return L.fifty;
     if (src === 'Vai alla griglia - Financial Authority Database - 50 Stati USA →') return L.grid;
     if (src === '← Torna a Bar-pedia - Avvocati nel Mondo') return L.back;
