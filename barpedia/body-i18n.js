@@ -3,7 +3,7 @@
 
   var translations = {
     it: {
-      countryNav: 'Country', notice: '',
+      countryNav: 'Chi Siamo', notice: '',
       disclaimer: '<strong>Bar-pedia</strong> - Pagina esplicativa · non è un Ordine professionale, non certifica avvocati.',
       scam: "Dopo la truffa finanziaria, la vittima viene spesso ricontattata da un sedicente avvocato che mostra l'esca del <strong>recupero dei capitali rubati</strong>. Chiede spese legali anticipate, tasse, sblocco fondi. È la truffa della truffa.",
       steps: "<strong>Prima di pagare, fai l'Effettiva Verifica in 3 passi:</strong>",
@@ -14,12 +14,13 @@
       countryUK: 'Regno Unito - Bar Council / Solicitors Regulation Authority', countryCH: 'Svizzera - Ordine Avvocati Cantonale',
       countryES: 'Spagna - Consejo General de la Abogacía Española', countryDE: 'Germania - Bundesrechtsanwaltskammer',
       countryIT: 'Italia - Consiglio Nazionale Forense', countryUS: 'USA - State Bar',
-      notListed: '<strong>Se non risulta:</strong> non pagare anticipi. Consulta la <a href="/authority/amev-equivalenza-lang-9-EU.html">Scheda Equivalenza AMEV</a> e la <a href="/">Scheda Paese AMEV</a> per denunciare.',
-      method: "<strong>Nota metodologica:</strong> AMEV è marchio informativo di www.amevfirenze.it. Non è un'Autorità di vigilanza né un Ordine professionale. Non certifica avvocati. Rimanda sempre alla fonte ufficiale.",
+      notListed: "<strong>Se non risulta:</strong> non pagare anticipi.",
+      aboutTitle: "Chi Siamo",
+      aboutText: "AMEV è un marchio informativo di www.amevfirenze.it. Non è un'Autorità di vigilanza né un Ordine professionale e non certifica avvocati. Consulta la <a href=\"/authority/amev-equivalenza-lang-9-EU.html\">Scheda Equivalenza AMEV</a> e la <a href=\"/\">Scheda Paese AMEV</a> per denunciare. Rimanda sempre alla fonte ufficiale.",
       footer: '<a href="/">Torna alla pagina iniziale AMEV</a> | <a href="/#countries-section">Financial Authority Database - Autorità Finanziarie</a>'
     },
     en: {
-      countryNav: 'Country', notice: 'Headings, navigation and page text are translated.',
+      countryNav: 'About Us', notice: 'Titles, navigation and page text are translated.',
       disclaimer: '<strong>Bar-pedia</strong> - Informational page · not a professional bar association and does not certify lawyers.',
       scam: 'After a financial scam, victims are often contacted by a supposed lawyer dangling the promise of <strong>recovering stolen funds</strong>. They demand advance legal fees, taxes or money to release funds. This is the scam after the scam.',
       steps: '<strong>Before paying, carry out the Effective Verification in 3 steps:</strong>',
@@ -30,12 +31,13 @@
       countryUK: 'United Kingdom - Bar Council / Solicitors Regulation Authority', countryCH: 'Switzerland - Cantonal Bar Association',
       countryES: 'Spain - General Council of Spanish Lawyers', countryDE: 'Germany - Federal Bar Association',
       countryIT: 'Italy - National Bar Council', countryUS: 'USA - State Bar',
-      notListed: '<strong>If they are not listed:</strong> do not pay in advance. Consult the <a href="/authority/amev-equivalenza-lang-9-EU.html">AMEV Equivalence page</a> and the <a href="/">AMEV country page</a> to report it.',
-      method: '<strong>Methodological note:</strong> AMEV is an informational trademark of www.amevfirenze.it. It is not a supervisory authority or a professional bar association. It does not certify lawyers. Always refer to the official source.',
+      notListed: "<strong>If they are not listed:</strong> do not pay in advance.",
+      aboutTitle: "About Us",
+      aboutText: "AMEV is an informational trademark of www.amevfirenze.it. It is not a supervisory authority or a professional bar association and does not certify lawyers. Consult the <a href=\"/authority/amev-equivalenza-lang-9-EU.html\">AMEV Equivalence page</a> and the <a href=\"/\">AMEV country page</a> to report concerns. Always refer to the official source.",
       footer: '<a href="/">Back to the AMEV home page</a> | <a href="/#countries-section">Financial Authority Database - Financial Authorities</a>'
     },
     es: {
-      countryNav: 'País', notice: 'Los títulos, la navegación y el texto de la página están traducidos.',
+      countryNav: 'Quiénes somos', notice: 'Los títulos, la navegación y el texto de la página están traducidos.',
       disclaimer: '<strong>Bar-pedia</strong> - Página informativa · no es un colegio profesional ni certifica abogados.',
       scam: 'Después de una estafa financiera, a menudo vuelven a contactar con la víctima haciéndose pasar por abogados y prometiendo la <strong>recuperación del dinero robado</strong>. Exigen honorarios anticipados, impuestos o pagos para desbloquear fondos. Es la estafa después de la estafa.',
       steps: '<strong>Antes de pagar, realiza la Verificación Efectiva en 3 pasos:</strong>',
@@ -46,12 +48,13 @@
       countryUK: 'Reino Unido - Bar Council / Solicitors Regulation Authority', countryCH: 'Suiza - Colegio Cantonal de Abogados',
       countryES: 'España - Consejo General de la Abogacía Española', countryDE: 'Alemania - Colegio Federal de Abogados',
       countryIT: 'Italia - Consejo Nacional Forense', countryUS: 'EE. UU. - Colegio de Abogados estatal',
-      notListed: '<strong>Si no aparece:</strong> no pagues anticipos. Consulta la <a href="/authority/amev-equivalenza-lang-9-EU.html">Página de equivalencia AMEV</a> y la <a href="/">Ficha país AMEV</a> para denunciarlo.',
-      method: '<strong>Nota metodológica:</strong> AMEV es una marca informativa de www.amevfirenze.it. No es una autoridad de supervisión ni un colegio profesional. No certifica abogados. Consulta siempre la fuente oficial.',
+      notListed: "<strong>Si no aparece:</strong> no pagues anticipos.",
+      aboutTitle: "Quiénes somos",
+      aboutText: "AMEV es una marca informativa de www.amevfirenze.it. No es una autoridad de supervisión ni un colegio profesional y no certifica abogados. Consulta la <a href=\"/authority/amev-equivalenza-lang-9-EU.html\">página de equivalencia AMEV</a> y la <a href=\"/\">ficha país AMEV</a> para denunciarlo. Consulta siempre la fuente oficial.",
       footer: '<a href="/">Volver a la página de inicio de AMEV</a> | <a href="/#countries-section">Financial Authority Database - Autoridades financieras</a>'
     },
     fr: {
-      countryNav: 'Pays', notice: 'Les titres, la navigation et le texte de la page sont traduits.',
+      countryNav: 'Qui sommes-nous', notice: 'Les titres, la navigation et le texte de la page sont traduits.',
       disclaimer: '<strong>Bar-pedia</strong> - Page informative · ce n\'est pas un ordre professionnel et elle ne certifie pas les avocats.',
       scam: 'Après une fraude financière, la victime est souvent recontactée par un prétendu avocat qui lui promet de <strong>récupérer les capitaux volés</strong>. Il demande des honoraires, des taxes ou des frais de déblocage à l\'avance. C\'est l\'arnaque après l\'arnaque.',
       steps: '<strong>Avant de payer, effectuez la Vérification Effective en 3 étapes :</strong>',
@@ -62,12 +65,13 @@
       countryUK: 'Royaume-Uni - Bar Council / Solicitors Regulation Authority', countryCH: 'Suisse - Ordre cantonal des avocats',
       countryES: 'Espagne - Conseil général du barreau espagnol', countryDE: 'Allemagne - Barreau fédéral',
       countryIT: 'Italie - Conseil national du barreau', countryUS: 'États-Unis - Barreau de l’État',
-      notListed: '<strong>S’il n’apparaît pas :</strong> ne payez pas d’avance. Consultez la <a href="/authority/amev-equivalenza-lang-9-EU.html">page d’équivalence AMEV</a> et la <a href="/">fiche pays AMEV</a> pour le signaler.',
-      method: '<strong>Note méthodologique :</strong> AMEV est une marque informative de www.amevfirenze.it. Ce n’est ni une autorité de surveillance ni un ordre professionnel. AMEV ne certifie pas les avocats. Référez-vous toujours à la source officielle.',
+      notListed: "<strong>S’il n’apparaît pas :</strong> ne payez pas d’avance.",
+      aboutTitle: "Qui sommes-nous",
+      aboutText: "AMEV est une marque informative de www.amevfirenze.it. Ce n’est ni une autorité de surveillance ni un ordre professionnel et AMEV ne certifie pas les avocats. Consultez la <a href=\"/authority/amev-equivalenza-lang-9-EU.html\">page d’équivalence AMEV</a> et la <a href=\"/\">fiche pays AMEV</a> pour signaler le cas. Référez-vous toujours à la source officielle.",
       footer: '<a href="/">Retour à la page d’accueil AMEV</a> | <a href="/#countries-section">Financial Authority Database - Autorités financières</a>'
     },
     de: {
-      countryNav: 'Land', notice: 'Überschriften, Navigation und Seitentext sind übersetzt.',
+      countryNav: 'Über uns', notice: 'Überschriften, Navigation und Seitentext sind übersetzt.',
       disclaimer: '<strong>Bar-pedia</strong> - Informationsseite · keine Berufskammer und keine Zertifizierung von Anwälten.',
       scam: 'Nach einem Finanzbetrug wird das Opfer oft von einem angeblichen Anwalt erneut kontaktiert, der die <strong>Rückholung gestohlener Gelder</strong> verspricht. Dafür verlangt er Vorschüsse, Steuern oder Gebühren zur Freigabe von Geldern. Das ist der Betrug nach dem Betrug.',
       steps: '<strong>Prüfen Sie vor einer Zahlung in 3 Schritten:</strong>',
@@ -78,12 +82,13 @@
       countryUK: 'Vereinigtes Königreich - Bar Council / Solicitors Regulation Authority', countryCH: 'Schweiz - Kantonaler Anwaltsverband',
       countryES: 'Spanien - Generalrat der spanischen Anwaltschaft', countryDE: 'Deutschland - Bundesrechtsanwaltskammer',
       countryIT: 'Italien - Nationaler Anwaltsrat', countryUS: 'USA - Staatliche Anwaltskammer',
-      notListed: '<strong>Nicht aufgeführt?</strong> Zahlen Sie nichts im Voraus. Nutzen Sie die <a href="/authority/amev-equivalenza-lang-9-EU.html">AMEV-Äquivalenzseite</a> und die <a href="/">AMEV-Länderseite</a>, um den Fall zu melden.',
-      method: '<strong>Methodischer Hinweis:</strong> AMEV ist eine Informationsmarke von www.amevfirenze.it. Sie ist weder eine Aufsichtsbehörde noch eine Berufskammer. AMEV zertifiziert keine Anwälte. Maßgeblich ist immer die offizielle Quelle.',
+      notListed: "<strong>Nicht aufgeführt?</strong> Zahlen Sie nichts im Voraus.",
+      aboutTitle: "Über uns",
+      aboutText: "AMEV ist eine Informationsmarke von www.amevfirenze.it. AMEV ist weder eine Aufsichtsbehörde noch eine Berufskammer und zertifiziert keine Anwälte. Nutzen Sie die <a href=\"/authority/amev-equivalenza-lang-9-EU.html\">AMEV-Äquivalenzseite</a> und die <a href=\"/\">AMEV-Länderseite</a>, um den Fall zu melden. Maßgeblich ist immer die offizielle Quelle.",
       footer: '<a href="/">Zurück zur AMEV-Startseite</a> | <a href="/#countries-section">Financial Authority Database - Finanzaufsichtsbehörden</a>'
     },
     pt: {
-      countryNav: 'País', notice: 'Os títulos, a navegação e o texto da página estão traduzidos.',
+      countryNav: 'Quem Somos', notice: 'Os títulos, a navegação e o texto da página estão traduzidos.',
       disclaimer: '<strong>Bar-pedia</strong> - Página informativa · não é uma ordem profissional nem certifica advogados.',
       scam: 'Após uma fraude financeira, a vítima é muitas vezes contactada por um suposto advogado que promete a <strong>recuperação do dinheiro roubado</strong>. São exigidos honorários antecipados, impostos ou pagamentos para desbloquear fundos. É o golpe depois do golpe.',
       steps: '<strong>Antes de pagar, faça a Verificação Efetiva em 3 passos:</strong>',
@@ -94,12 +99,13 @@
       countryUK: 'Reino Unido - Bar Council / Solicitors Regulation Authority', countryCH: 'Suíça - Ordem Cantonal dos Advogados',
       countryES: 'Espanha - Conselho Geral da Advocacia Espanhola', countryDE: 'Alemanha - Ordem Federal dos Advogados',
       countryIT: 'Itália - Conselho Nacional Forense', countryUS: 'EUA - Ordem estadual dos Advogados',
-      notListed: '<strong>Se não constar:</strong> não pague antecipadamente. Consulte a <a href="/authority/amev-equivalenza-lang-9-EU.html">página de equivalência AMEV</a> e a <a href="/">ficha do país AMEV</a> para denunciar.',
-      method: '<strong>Nota metodológica:</strong> AMEV é uma marca informativa de www.amevfirenze.it. Não é uma autoridade de supervisão nem uma ordem profissional. Não certifica advogados. Consulte sempre a fonte oficial.',
+      notListed: "<strong>Se não constar:</strong> não pague antecipadamente.",
+      aboutTitle: "Quem Somos",
+      aboutText: "AMEV é uma marca informativa de www.amevfirenze.it. Não é uma autoridade de supervisão nem uma ordem profissional e não certifica advogados. Consulte a <a href=\"/authority/amev-equivalenza-lang-9-EU.html\">página de equivalência AMEV</a> e a <a href=\"/\">ficha do país AMEV</a> para denunciar. Consulte sempre a fonte oficial.",
       footer: '<a href="/">Voltar à página inicial da AMEV</a> | <a href="/#countries-section">Financial Authority Database - Autoridades financeiras</a>'
     },
     nl: {
-      countryNav: 'Land', notice: 'Koppen, navigatie en tekst van de pagina zijn vertaald.',
+      countryNav: 'Over ons', notice: 'Koppen, navigatie en tekst van de pagina zijn vertaald.',
       disclaimer: '<strong>Bar-pedia</strong> - Informatieve pagina · geen beroepsorde en geen certificering van advocaten.',
       scam: 'Na financiële fraude wordt het slachtoffer vaak opnieuw benaderd door een zogenaamde advocaat die belooft het <strong>gestolen geld terug te halen</strong>. Er worden vooraf juridische kosten, belastingen of vrijgavekosten geëist. Dat is de oplichting na de oplichting.',
       steps: '<strong>Voer vóór betaling de Effectieve Verificatie uit in 3 stappen:</strong>',
@@ -110,12 +116,13 @@
       countryUK: 'Verenigd Koninkrijk - Bar Council / Solicitors Regulation Authority', countryCH: 'Zwitserland - Kantonnale Orde van Advocaten',
       countryES: 'Spanje - Algemene Raad van de Spaanse Advocatuur', countryDE: 'Duitsland - Federale Orde van Advocaten',
       countryIT: 'Italië - Nationale Orde van Advocaten', countryUS: 'VS - Orde van Advocaten per staat',
-      notListed: '<strong>Niet vermeld?</strong> Betaal niets vooraf. Raadpleeg de <a href="/authority/amev-equivalenza-lang-9-EU.html">AMEV-equivalentiepagina</a> en de <a href="/">AMEV-landenpagina</a> om dit te melden.',
-      method: '<strong>Methodologische noot:</strong> AMEV is een informatief merk van www.amevfirenze.it. Het is geen toezichthouder of beroepsorde en certificeert geen advocaten. Raadpleeg altijd de officiële bron.',
+      notListed: "<strong>Niet vermeld?</strong> Betaal niets vooraf.",
+      aboutTitle: "Over ons",
+      aboutText: "AMEV is een informatief merk van www.amevfirenze.it. Het is geen toezichthouder of beroepsorde en certificeert geen advocaten. Raadpleeg de <a href=\"/authority/amev-equivalenza-lang-9-EU.html\">AMEV-equivalentiepagina</a> en de <a href=\"/\">AMEV-landenpagina</a> om dit te melden. Raadpleeg altijd de officiële bron.",
       footer: '<a href="/">Terug naar de AMEV-startpagina</a> | <a href="/#countries-section">Financial Authority Database - Financiële toezichthouders</a>'
     },
     pl: {
-      countryNav: 'Kraj', notice: 'Przetłumaczono nagłówki, nawigację i tekst strony.',
+      countryNav: 'O nas', notice: 'Przetłumaczono nagłówki, nawigację i tekst strony.',
       disclaimer: '<strong>Bar-pedia</strong> - Strona informacyjna · nie jest samorządem zawodowym i nie certyfikuje prawników.',
       scam: 'Po oszustwie finansowym ofiara jest często ponownie kontaktowana przez rzekomego prawnika, który obiecuje <strong>odzyskanie skradzionych środków</strong>. Żąda z góry opłat prawnych, podatków lub pieniędzy za odblokowanie środków. To oszustwo po oszustwie.',
       steps: '<strong>Przed zapłatą przeprowadź Skuteczną Weryfikację w 3 krokach:</strong>',
@@ -126,12 +133,13 @@
       countryUK: 'Wielka Brytania - Bar Council / Solicitors Regulation Authority', countryCH: 'Szwajcaria - Kantonalna Izba Adwokacka',
       countryES: 'Hiszpania - Generalna Rada Adwokatury Hiszpańskiej', countryDE: 'Niemcy - Federalna Izba Adwokacka',
       countryIT: 'Włochy - Krajowa Rada Adwokacka', countryUS: 'USA - Stanowa Izba Adwokacka',
-      notListed: '<strong>Brak wpisu?</strong> Nie wpłacaj zaliczek. Sprawdź <a href="/authority/amev-equivalenza-lang-9-EU.html">stronę równoważności AMEV</a> oraz <a href="/">stronę kraju AMEV</a>, aby zgłosić sprawę.',
-      method: '<strong>Nota metodologiczna:</strong> AMEV jest znakiem informacyjnym www.amevfirenze.it. Nie jest organem nadzoru ani samorządem zawodowym i nie certyfikuje prawników. Zawsze korzystaj z oficjalnego źródła.',
+      notListed: "<strong>Brak wpisu?</strong> Nie wpłacaj zaliczek.",
+      aboutTitle: "O nas",
+      aboutText: "AMEV jest znakiem informacyjnym www.amevfirenze.it. Nie jest organem nadzoru ani samorządem zawodowym i nie certyfikuje prawników. Sprawdź <a href=\"/authority/amev-equivalenza-lang-9-EU.html\">stronę równoważności AMEV</a> oraz <a href=\"/\">stronę kraju AMEV</a>, aby zgłosić sprawę. Zawsze korzystaj z oficjalnego źródła.",
       footer: '<a href="/">Powrót do strony głównej AMEV</a> | <a href="/#countries-section">Financial Authority Database - Organy nadzoru finansowego</a>'
     },
     ro: {
-      countryNav: 'Țară', notice: 'Titlurile, navigarea și textul paginii sunt traduse.',
+      countryNav: 'Despre noi', notice: 'Titlurile, navigarea și textul paginii sunt traduse.',
       disclaimer: '<strong>Bar-pedia</strong> - Pagină informativă · nu este un ordin profesional și nu certifică avocați.',
       scam: 'După o fraudă financiară, victima este adesea contactată din nou de un presupus avocat care promite <strong>recuperarea banilor furați</strong>. Acesta cere în avans onorarii, taxe sau bani pentru deblocarea fondurilor. Este escrocheria de după escrocherie.',
       steps: '<strong>Înainte de plată, efectuează Verificarea Efectivă în 3 pași:</strong>',
@@ -142,8 +150,9 @@
       countryUK: 'Regatul Unit - Bar Council / Solicitors Regulation Authority', countryCH: 'Elveția - Baroul Cantonal',
       countryES: 'Spania - Consiliul General al Baroului Spaniol', countryDE: 'Germania - Baroul Federal',
       countryIT: 'Italia - Consiliul Național al Barourilor', countryUS: 'SUA - Baroul statal',
-      notListed: '<strong>Dacă nu apare:</strong> nu plăti în avans. Consultă <a href="/authority/amev-equivalenza-lang-9-EU.html">pagina de echivalență AMEV</a> și <a href="/">pagina de țară AMEV</a> pentru a raporta.',
-      method: '<strong>Notă metodologică:</strong> AMEV este o marcă informativă a www.amevfirenze.it. Nu este autoritate de supraveghere sau ordin profesional și nu certifică avocați. Consultă întotdeauna sursa oficială.',
+      notListed: "<strong>Dacă nu apare:</strong> nu plăti în avans.",
+      aboutTitle: "Despre noi",
+      aboutText: "AMEV este o marcă informativă a www.amevfirenze.it. Nu este autoritate de supraveghere sau ordin profesional și nu certifică avocați. Consultă <a href=\"/authority/amev-equivalenza-lang-9-EU.html\">pagina de echivalență AMEV</a> și <a href=\"/\">pagina de țară AMEV</a> pentru a raporta. Consultă întotdeauna sursa oficială.",
       footer: '<a href="/">Înapoi la pagina principală AMEV</a> | <a href="/#countries-section">Financial Authority Database - Autorități financiare</a>'
     }
   };
