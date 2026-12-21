@@ -3,6 +3,12 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#f2e7d2">
+<meta name="application-name" content="AMEV Bar-pedia">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="AMEV Bar-pedia">
+<link rel="apple-touch-icon" href="/icon-192.png">
+<link rel="manifest" href="/barpedia/manifest.webmanifest">
 <title>AMEV Bar-pedia - Avvocati nel Mondo Effettiva Verifica | Verifica Albo Avvocati</title>
 <meta name="description" content="Sei stato truffato e un avvocato ti promette di recuperare i capitali rubati? Prima di pagare, verifica se risulta davvero iscritto al Bar / Albo ufficiale del suo Paese. Effettiva Verifica AMEV.">
 <link rel="canonical" href="https://www.amevfirenze.it/barpedia/">
@@ -113,6 +119,28 @@ a:hover { color: #4b2b16; }
   box-shadow: 0 5px 12px rgba(63, 45, 31, .15);
 }
 .country-link:focus-visible { outline: 3px solid #6c4a24; outline-offset: 3px; }
+.pwa-install {
+  margin: 0 0 1.5rem;
+  padding: 16px 18px;
+  border: 1px solid #c5aa83;
+  border-radius: 12px;
+  background: #f7edda;
+}
+.pwa-install h2 { margin: 0 0 .5rem; font-size: 1.2rem; }
+.pwa-install p { margin: .45rem 0; }
+.pwa-install button {
+  margin-top: .5rem;
+  padding: .7rem 1rem;
+  border: 0;
+  border-radius: 8px;
+  background: #50351f;
+  color: #fff;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+.pwa-install button:focus-visible { outline: 3px solid #6c4a24; outline-offset: 3px; }
+#barpedia-install-status:empty { display: none; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; }
 }
@@ -120,6 +148,13 @@ a:hover { color: #4b2b16; }
 </head>
 <body>
 <main class="page-column page-content">
+<section class="pwa-install" aria-labelledby="pwa-install-title">
+  <h2 id="pwa-install-title" data-i18n="pwaTitle">Installa Bar-pedia</h2>
+  <p data-i18n="pwaInstructions">Su iPhone o iPad, apri questa pagina in Safari, tocca Condividi e scegli “Aggiungi alla schermata Home”. Su Android e sui browser desktop supportati, usa il pulsante di installazione o il menu del browser.</p>
+  <button id="barpedia-install" type="button" data-i18n="pwaButton" hidden>Installa Bar-pedia</button>
+  <p id="barpedia-install-status" data-i18n="pwaStatus" role="status" aria-live="polite"></p>
+  <p data-i18n="pwaInfo">La pagina e le traduzioni sono disponibili offline dopo la prima apertura; registri ufficiali e collegamenti esterni richiedono Internet. Gli Ordini degli Avvocati possono integrare questa guida nelle proprie app tramite il suo indirizzo web.</p>
+</section>
 <h1>AMEV - Avvocati nel Mondo Effettiva Verifica</h1>
 <p data-i18n="disclaimer"><strong>Bar-pedia</strong> - Pagina esplicativa · non è un Ordine professionale, non certifica avvocati.</p>
 
@@ -153,5 +188,6 @@ a:hover { color: #4b2b16; }
 </main>
 <script src="/barpedia/i18n.js" defer></script>
 <script src="/barpedia/body-i18n.js" defer></script>
+<script src="/barpedia/pwa.js" defer></script>
 </body>
 </html>
