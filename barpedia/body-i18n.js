@@ -18,7 +18,7 @@ countryHeading: 'CERCA l\'AVVOCATO nel suo PAESE / REGISTRO UFFICIALE (BAR) e VE
       countryIT: 'Italia - Consiglio Nazionale Forense', countryUS: 'USA - State Bar',
       notListed: "<strong>Se non risulta:</strong> non pagare anticipi.",
       aboutTitle: "Chi Siamo",
-      aboutText: "AMEV è un marchio informativo di www.amevfirenze.it. Non è un'Autorità di vigilanza né un Ordine professionale e non certifica avvocati. Consulta la <a href=\"/authority/amev-equivalenza-lang-9-EU.html\">Scheda Equivalenza AMEV</a> e la <a href=\"/\">Scheda Paese AMEV</a> per denunciare. Rimanda sempre alla fonte ufficiale.",
+      aboutText: "AMEV è un marchio informativo di www.amevfirenze.it. Non è un'Autorità di vigilanza né un Ordine professionale e non certifica avvocati. Consulta la <a href=\"/authority/amev-equivalenza-lang-9-EU.html\">Scheda Equivalenza AMEV</a>. Rimanda sempre alla fonte ufficiale.",
       footer: '<a href="/">Torna alla pagina iniziale AMEV</a> | <a href="/#countries-section">Financial Authority Database - Autorità Finanziarie</a>'
     },
     en: {
@@ -37,7 +37,7 @@ countryHeading: 'SEARCH FOR THE LAWYER in their COUNTRY / OFFICIAL REGISTER (BAR
       countryIT: 'Italy - National Bar Council', countryUS: 'USA - State Bar',
       notListed: "<strong>If they are not listed:</strong> do not pay in advance.",
       aboutTitle: "About Us",
-      aboutText: "AMEV is an informational trademark of www.amevfirenze.it. It is not a supervisory authority or a professional bar association and does not certify lawyers. Consult the <a href=\"/authority/amev-equivalenza-lang-9-EU.html\">AMEV Equivalence page</a> and the <a href=\"/\">AMEV country page</a> to report concerns. Always refer to the official source.",
+      aboutText: "AMEV is an informational trademark of www.amevfirenze.it. It is not a supervisory authority or a professional bar association and does not certify lawyers. Consult the <a href=\"/authority/amev-equivalenza-lang-9-EU.html\">AMEV Equivalence page</a>. Always refer to the official source.",
       footer: '<a href="/">Back to the AMEV home page</a> | <a href="/#countries-section">Financial Authority Database - Financial Authorities</a>'
     },
     es: {
@@ -56,7 +56,7 @@ countryHeading: 'BUSCA AL ABOGADO en su PAÍS / REGISTRO OFICIAL (BAR) y VERIFIC
       countryIT: 'Italia - Consejo Nacional Forense', countryUS: 'EE. UU. - Colegio de Abogados estatal',
       notListed: "<strong>Si no aparece:</strong> no pagues anticipos.",
       aboutTitle: "Quiénes somos",
-      aboutText: "AMEV es una marca informativa de www.amevfirenze.it. No es una autoridad de supervisión ni un colegio profesional y no certifica abogados. Consulta la <a href=\"/authority/amev-equivalenza-lang-9-EU.html\">página de equivalencia AMEV</a> y la <a href=\"/\">ficha país AMEV</a> para denunciarlo. Consulta siempre la fuente oficial.",
+      aboutText: "AMEV es una marca informativa de www.amevfirenze.it. No es una autoridad de supervisión ni un colegio profesional y no certifica abogados. Consulta la <a href=\"/authority/amev-equivalenza-lang-9-EU.html\">página de equivalencia AMEV</a>. Consulta siempre la fuente oficial.",
       footer: '<a href="/">Volver a la página de inicio de AMEV</a> | <a href="/#countries-section">Financial Authority Database - Autoridades financieras</a>'
     },
     fr: {
@@ -75,7 +75,7 @@ countryHeading: 'CHERCHEZ l’AVOCAT dans son PAYS / REGISTRE OFFICIEL (BAR) et 
       countryIT: 'Italie - Conseil national du barreau', countryUS: 'États-Unis - Barreau de l’État',
       notListed: "<strong>S’il n’apparaît pas :</strong> ne payez pas d’avance.",
       aboutTitle: "Qui sommes-nous",
-      aboutText: "AMEV est une marque informative de www.amevfirenze.it. Ce n’est ni une autorité de surveillance ni un ordre professionnel et AMEV ne certifie pas les avocats. Consultez la <a href=\"/authority/amev-equivalenza-lang-9-EU.html\">page d’équivalence AMEV</a> et la <a href=\"/\">fiche pays AMEV</a> pour signaler le cas. Référez-vous toujours à la source officielle.",
+      aboutText: "AMEV est une marque informative de www.amevfirenze.it. Ce n’est ni une autorité de surveillance ni un ordre professionnel et AMEV ne certifie pas les avocats. Consultez la <a href=\"/authority/amev-equivalenza-lang-9-EU.html\">page d’équivalence AMEV</a>. Référez-vous toujours à la source officielle.",
       footer: '<a href="/">Retour à la page d’accueil AMEV</a> | <a href="/#countries-section">Financial Authority Database - Autorités financières</a>'
     },
     de: {
@@ -94,7 +94,7 @@ countryHeading: 'SUCHEN SIE den ANWALT in seinem LAND / OFFIZIELLES REGISTER (BA
       countryIT: 'Italien - Nationaler Anwaltsrat', countryUS: 'USA - Staatliche Anwaltskammer',
       notListed: "<strong>Nicht aufgeführt?</strong> Zahlen Sie nichts im Voraus.",
       aboutTitle: "Über uns",
-      aboutText: "AMEV ist eine Informationsmarke von www.amevfirenze.it. AMEV ist weder eine Aufsichtsbehörde noch eine Berufskammer und zertifiziert keine Anwälte. Nutzen Sie die <a href=\"/authority/amev-equivalenza-lang-9-EU.html\">AMEV-Äquivalenzseite</a> und die <a href=\"/\">AMEV-Länderseite</a>, um den Fall zu melden. Maßgeblich ist immer die offizielle Quelle.",
+      aboutText: "AMEV ist eine Informationsmarke von www.amevfirenze.it. AMEV ist weder eine Aufsichtsbehörde noch eine Berufskammer und zertifiziert keine Anwälte. Nutzen Sie die <a href=\"/authority/amev-equivalenza-lang-9-EU.html\">AMEV-Äquivalenzseite</a>. Maßgeblich ist immer die offizielle Quelle.",
       footer: '<a href="/">Zurück zur AMEV-Startseite</a> | <a href="/#countries-section">Financial Authority Database - Finanzaufsichtsbehörden</a>'
     },
     pt: {
@@ -113,7 +113,7 @@ countryHeading: 'PESQUISE O ADVOGADO no seu PAÍS / REGISTO OFICIAL (BAR) e VERI
       countryIT: 'Itália - Conselho Nacional Forense', countryUS: 'EUA - Ordem estadual dos Advogados',
       notListed: "<strong>Se não constar:</strong> não pague antecipadamente.",
       aboutTitle: "Quem Somos",
-      aboutText: "AMEV é uma marca informativa de www.amevfirenze.it. Não é uma autoridade de supervisão nem uma ordem profissional e não certifica advogados. Consulte a <a href=\"/authority/amev-equivalenza-lang-9-EU.html\">página de equivalência AMEV</a> e a <a href=\"/\">ficha do país AMEV</a> para denunciar. Consulte sempre a fonte oficial.",
+      aboutText: "AMEV é uma marca informativa de www.amevfirenze.it. Não é uma autoridade de supervisão nem uma ordem profissional e não certifica advogados. Consulte a <a href=\"/authority/amev-equivalenza-lang-9-EU.html\">página de equivalência AMEV</a>. Consulte sempre a fonte oficial.",
       footer: '<a href="/">Voltar à página inicial da AMEV</a> | <a href="/#countries-section">Financial Authority Database - Autoridades financeiras</a>'
     },
     nl: {
@@ -132,7 +132,7 @@ countryHeading: 'ZOEK DE ADVOCAAT in uw LAND / OFFICIEEL REGISTER (BALIE) en CON
       countryIT: 'Italië - Nationale Orde van Advocaten', countryUS: 'VS - Orde van Advocaten per staat',
       notListed: "<strong>Niet vermeld?</strong> Betaal niets vooraf.",
       aboutTitle: "Over ons",
-      aboutText: "AMEV is een informatief merk van www.amevfirenze.it. Het is geen toezichthouder of beroepsorde en certificeert geen advocaten. Raadpleeg de <a href=\"/authority/amev-equivalenza-lang-9-EU.html\">AMEV-equivalentiepagina</a> en de <a href=\"/\">AMEV-landenpagina</a> om dit te melden. Raadpleeg altijd de officiële bron.",
+      aboutText: "AMEV is een informatief merk van www.amevfirenze.it. Het is geen toezichthouder of beroepsorde en certificeert geen advocaten. Raadpleeg de <a href=\"/authority/amev-equivalenza-lang-9-EU.html\">AMEV-equivalentiepagina</a>. Raadpleeg altijd de officiële bron.",
       footer: '<a href="/">Terug naar de AMEV-startpagina</a> | <a href="/#countries-section">Financial Authority Database - Financiële toezichthouders</a>'
     },
     pl: {
@@ -151,7 +151,7 @@ countryHeading: 'WYSZUKAJ PRAWNIKA w jego KRAJU / OFICJALNY REJESTR (BAR) i ZWER
       countryIT: 'Włochy - Krajowa Rada Adwokacka', countryUS: 'USA - Stanowa Izba Adwokacka',
       notListed: "<strong>Brak wpisu?</strong> Nie wpłacaj zaliczek.",
       aboutTitle: "O nas",
-      aboutText: "AMEV jest znakiem informacyjnym www.amevfirenze.it. Nie jest organem nadzoru ani samorządem zawodowym i nie certyfikuje prawników. Sprawdź <a href=\"/authority/amev-equivalenza-lang-9-EU.html\">stronę równoważności AMEV</a> oraz <a href=\"/\">stronę kraju AMEV</a>, aby zgłosić sprawę. Zawsze korzystaj z oficjalnego źródła.",
+      aboutText: "AMEV jest znakiem informacyjnym www.amevfirenze.it. Nie jest organem nadzoru ani samorządem zawodowym i nie certyfikuje prawników. Sprawdź <a href=\"/authority/amev-equivalenza-lang-9-EU.html\">stronę równoważności AMEV</a>. Zawsze korzystaj z oficjalnego źródła.",
       footer: '<a href="/">Powrót do strony głównej AMEV</a> | <a href="/#countries-section">Financial Authority Database - Organy nadzoru finansowego</a>'
     },
     ro: {
@@ -170,7 +170,7 @@ countryHeading: 'CAUTĂ AVOCATUL în ȚARA sa / REGISTRU OFICIAL (BAR) și VERIF
       countryIT: 'Italia - Consiliul Național al Barourilor', countryUS: 'SUA - Baroul statal',
       notListed: "<strong>Dacă nu apare:</strong> nu plăti în avans.",
       aboutTitle: "Despre noi",
-      aboutText: "AMEV este o marcă informativă a www.amevfirenze.it. Nu este autoritate de supraveghere sau ordin profesional și nu certifică avocați. Consultă <a href=\"/authority/amev-equivalenza-lang-9-EU.html\">pagina de echivalență AMEV</a> și <a href=\"/\">pagina de țară AMEV</a> pentru a raporta. Consultă întotdeauna sursa oficială.",
+      aboutText: "AMEV este o marcă informativă a www.amevfirenze.it. Nu este autoritate de supraveghere sau ordin profesional și nu certifică avocați. Consultă <a href=\"/authority/amev-equivalenza-lang-9-EU.html\">pagina de echivalență AMEV</a>. Consultă întotdeauna sursa oficială.",
       footer: '<a href="/">Înapoi la pagina principală AMEV</a> | <a href="/#countries-section">Financial Authority Database - Autorități financiare</a>'
     }
   };
