@@ -100,7 +100,7 @@
       equiv: 'AMEV-equivalentiepagina', paese: 'AMEV-landenpagina',
       method: 'Methodologische noot AMEV', todo: 'Wat te doen als de advocaat niet vermeld staat',
       todoContacts: 'Wat te doen als de advocaat niet vermeld staat of de contactgegevens niet kloppen',
-      perCountry: "ZOEK de ADVOCaat in zijn of haar LAND / OFFICIEEL REGISTER (BAR) en VERIFIËER",
+      perCountry: "ZOEK DE ADVOCAAT in uw LAND / OFFICIEEL REGISTER (BALIE) en CONTROLEER",
       fifty: 'De 50 Amerikaanse staten – waar alle links staan',
       grid: 'Naar het raster – Financial Authority Database – 50 Amerikaanse staten →',
       brand: 'AMEV – Advocaten wereldwijd Effectieve Verificatie',
