@@ -5,6 +5,7 @@ import androidx.compose.foundation.layout.requiredWidth
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.test.assertIsDisplayed
+import androidx.compose.ui.test.assertIsNotEnabled
 import androidx.compose.ui.test.junit4.createAndroidComposeRule
 import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.performClick
@@ -19,13 +20,13 @@ class VerificationLinksTest {
     val composeTestRule = createAndroidComposeRule<ComponentActivity>()
 
     @Test
-    fun italianLinksOpenExpectedPages() {
-        verifyLinks("it", "Verifica Avvocati", "Verifica Bancaria", 360)
+    fun italianBankingLinkIsUnavailable() {
+        verifyLinks("it", "Verifica Avvocati", "Verifica Bancaria\nNon disponibile", 360)
     }
 
     @Test
     fun englishLinksRemainVisibleOnNarrowScreen() {
-        verifyLinks("en", "Verify Lawyers", "Banking Safety", 320)
+        verifyLinks("en", "Verify Lawyers", "Banking Safety\nNot available", 320)
     }
 
     private fun verifyLinks(language: String, lawyersLabel: String, bankingLabel: String, width: Int) {
@@ -46,13 +47,10 @@ class VerificationLinksTest {
         }
 
         composeTestRule.onNodeWithText(lawyersLabel).assertIsDisplayed().performClick()
-        composeTestRule.onNodeWithText(bankingLabel).assertIsDisplayed().performClick()
+        composeTestRule.onNodeWithText(bankingLabel).assertIsDisplayed().assertIsNotEnabled()
         composeTestRule.runOnIdle {
             assertEquals(
-                listOf(
-                    "https://www.amevfirenze.it/barpedia/",
-                    "https://www.amevfirenze.it/tutela-attiva-risparmio/index.html"
-                ),
+                listOf("https://www.amevfirenze.it/barpedia/"),
                 openedUrls
             )
         }

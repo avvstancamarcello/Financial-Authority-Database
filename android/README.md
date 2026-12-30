@@ -29,12 +29,12 @@ Questa directory contiene la prima versione Android nativa del progetto, separat
 Sotto i campi Paese/Country e Authority sono disponibili due pulsanti:
 
 - **Verifica Avvocati / Verify Lawyers** apre `https://www.amevfirenze.it/barpedia/`.
-- **Verifica Bancaria / Banking Safety** apre `https://www.amevfirenze.it/tutela-attiva-risparmio/index.html`,
-  con l'intervista di sicurezza e i contenuti di tutela del risparmio.
+- **Verifica Bancaria / Banking Safety** e' visibile ma disattivato, senza
+  collegamenti: verra' attivato solo dopo autorizzazione.
 
-I collegamenti si aprono nel browser o nell'app web associata dal dispositivo.
-Non installano automaticamente una PWA e non incorporano le pagine nell'APK:
-per caricarle occorre una connessione, salvo eventuali copie offline gestite dal browser.
+Barpedia si apre nel browser o nell'app web associata dal dispositivo.
+Il pulsante non installa automaticamente una PWA e non incorpora la pagina nell'APK:
+per caricarla occorre una connessione, salvo eventuali copie offline gestite dal browser.
 Le etichette seguono la lingua IT/EN; i pulsanti vanno a capo sugli schermi stretti.
 La versione Android con questi accessi e' **1.1.6**, `versionCode = 3`.
 Per aggiornare un'installazione esistente senza disinstallarla, firmare l'APK con

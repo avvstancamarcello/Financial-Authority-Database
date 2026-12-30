@@ -412,11 +412,12 @@ fun CountriesScreen(
                 Text(UiText.get(language, "verify_lawyers"))
             }
             Button(
-                onClick = { onOpenUrl("https://www.amevfirenze.it/tutela-attiva-risparmio/index.html") },
+                onClick = {},
+                enabled = false,
                 modifier = Modifier.weight(1f).widthIn(min = 156.dp).heightIn(min = 48.dp),
                 contentPadding = PaddingValues(horizontal = 8.dp, vertical = 8.dp)
             ) {
-                Text(UiText.get(language, "verify_banking"))
+                Text("${UiText.get(language, "verify_banking")}\n${UiText.get(language, "not_available")}")
             }
         }
 
