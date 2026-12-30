@@ -24,7 +24,23 @@ Questa directory contiene la prima versione Android nativa del progetto, separat
 - `app/src/main/assets/data/international_institutions_types.json`
 - `app/src/main/assets/data/international_institutions_i18n.json`
 
-## Moduli e struttura
+## Collegamenti di verifica nella schermata iniziale
+
+Sotto i campi Paese/Country e Authority sono disponibili due pulsanti:
+
+- **Verifica Avvocati / Verify Lawyers** apre `https://www.amevfirenze.it/barpedia/`.
+- **Verifica Bancaria / Banking Safety** e' visibile ma disattivato, senza
+  collegamenti: verra' attivato solo dopo autorizzazione.
+
+Barpedia si apre nel browser o nell'app web associata dal dispositivo.
+Il pulsante non installa automaticamente una PWA e non incorpora la pagina nell'APK:
+per caricarla occorre una connessione, salvo eventuali copie offline gestite dal browser.
+Le etichette seguono la lingua IT/EN; i pulsanti vanno a capo sugli schermi stretti.
+La versione Android con questi accessi e' **1.1.6**, `versionCode = 3`.
+Per aggiornare un'installazione esistente senza disinstallarla, firmare l'APK con
+lo stesso keystore originale; la chiave debug generata su un altro computer non e' equivalente.
+
+## Struttura dei sorgenti
 
 - `data/`: parser JSON, repository, preferenze
 - `domain/`: modelli normalizzati

@@ -13,6 +13,7 @@ import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.grid.GridCells
 import androidx.compose.foundation.lazy.grid.LazyVerticalGrid
@@ -276,7 +277,7 @@ fun CountriesScreen(
                         selectedCountry = null
                         showCountryDropdown = newValue.trim().length >= 2 && newValue.trim().lowercase() !in stopWords
                     },
-                    label = { Text(if (language == "it") "Paese" else "Country") },
+                    placeholder = { Text(if (language == "it") "Paese" else "Country") },
                     trailingIcon = {
                         if (countryQuery.isNotBlank()) {
                             IconButton(onClick = {
@@ -289,7 +290,9 @@ fun CountriesScreen(
                         }
                     },
                     singleLine = true,
-                    modifier = Modifier.fillMaxWidth()
+                    modifier = Modifier.fillMaxWidth().semantics {
+                        contentDescription = if (language == "it") "Paese" else "Country"
+                    }
                 )
 
                 if (showCountryDropdown && matchingCountries.isNotEmpty() && countryQuery.trim().length >= 2) {
@@ -332,7 +335,7 @@ fun CountriesScreen(
                         selectedCountry = null
                         showAuthorityDropdown = newValue.trim().length >= 3 && newValue.trim().lowercase() !in stopWords
                     },
-                    label = { Text("Authority") },
+                    placeholder = { Text("Authority") },
                     trailingIcon = {
                         if (authorityQuery.isNotBlank()) {
                             IconButton(onClick = {
@@ -345,7 +348,9 @@ fun CountriesScreen(
                         }
                     },
                     singleLine = true,
-                    modifier = Modifier.fillMaxWidth()
+                    modifier = Modifier.fillMaxWidth().semantics {
+                        contentDescription = "Authority"
+                    }
                 )
 
                 if (showAuthorityDropdown && matchingAuthorities.isNotEmpty() && authorityQuery.trim().length >= 3) {
@@ -390,6 +395,29 @@ fun CountriesScreen(
                         }
                     }
                 }
+            }
+        }
+
+        FlowRow(
+            modifier = Modifier.fillMaxWidth(),
+            maxItemsInEachRow = 2,
+            horizontalArrangement = Arrangement.spacedBy(8.dp),
+            verticalArrangement = Arrangement.spacedBy(4.dp)
+        ) {
+            Button(
+                onClick = { onOpenUrl("https://www.amevfirenze.it/barpedia/") },
+                modifier = Modifier.weight(1f).widthIn(min = 156.dp).heightIn(min = 48.dp),
+                contentPadding = PaddingValues(horizontal = 8.dp, vertical = 8.dp)
+            ) {
+                Text(UiText.get(language, "verify_lawyers"))
+            }
+            Button(
+                onClick = {},
+                enabled = false,
+                modifier = Modifier.weight(1f).widthIn(min = 156.dp).heightIn(min = 48.dp),
+                contentPadding = PaddingValues(horizontal = 8.dp, vertical = 8.dp)
+            ) {
+                Text("${UiText.get(language, "verify_banking")}\n${UiText.get(language, "not_available")}")
             }
         }
 

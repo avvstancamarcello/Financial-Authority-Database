@@ -94,7 +94,7 @@ fun BrandSplashScreen(language: String) {
             modifier = Modifier.padding(24.dp)
         ) {
             Image(
-                painter = painterResource(id = R.drawable.app_shield_icon),
+                painter = painterResource(id = R.mipmap.ic_launcher),
                 contentDescription = "Brand Shield Icon",
                 modifier = Modifier
                     .size(140.dp)

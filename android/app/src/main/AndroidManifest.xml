@@ -3,9 +3,9 @@
 
     <application
         android:allowBackup="true"
-        android:icon="@drawable/app_shield_icon"
+        android:icon="@mipmap/ic_launcher"
         android:label="Financial Authority Database"
-        android:roundIcon="@drawable/app_shield_icon"
+        android:roundIcon="@mipmap/ic_launcher_round"
         android:supportsRtl="true"
         android:theme="@style/Theme.FinancialAuthorityDatabase">
         <activity
