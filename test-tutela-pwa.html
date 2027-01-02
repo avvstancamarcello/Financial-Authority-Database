@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="robots" content="noindex">
+  <title>Verifica PWA tutela del risparmio</title>
+</head>
+<body data-test-status="running">
+  <h1>Verifica PWA tutela del risparmio</h1>
+  <ul id="results"></ul>
+  <script>
+    const results = document.getElementById('results');
+    let failed = false;
+    function check(condition, message) {
+      const item = document.createElement('li');
+      item.textContent = `${condition ? 'PASS' : 'FAIL'} - ${message}`;
+      results.appendChild(item);
+      if (!condition) failed = true;
+    }
+
+    (async () => {
+      const frame = document.createElement('iframe');
+      frame.hidden = true;
+      try {
+        const response = await fetch('/tutela-attiva-risparmio/manifest.webmanifest');
+        if (!response.ok) throw new Error(`Manifest HTTP ${response.status}`);
+        const manifest = await response.json();
+        check(manifest.scope === '/tutela-attiva-risparmio/' &&
+          manifest.start_url.startsWith(manifest.scope) && manifest.display === 'standalone', 'Manifest dedicato');
+
+        await new Promise((resolve, reject) => {
+          const timeout = setTimeout(() => reject(new Error('Pagina non caricata')), 15000);
+          frame.onload = () => { clearTimeout(timeout); resolve(); };
+          frame.src = manifest.start_url;
+          document.body.appendChild(frame);
+        });
+
+        const doc = frame.contentDocument;
+        const win = frame.contentWindow;
+        check(doc.querySelectorAll('.esame-preventivo img').length === 10, 'Dieci slide nella pagina');
+        check(doc.querySelectorAll('.esame-preventivo a[hreflang]').length === 11, 'Undici PDF collegati');
+
+        const registration = await Promise.race([
+          win.navigator.serviceWorker.ready,
+          new Promise((_, reject) => setTimeout(() => reject(new Error('Service worker non pronto')), 15000))
+        ]);
+        check(new URL(registration.scope).pathname === manifest.scope, 'Service worker con ambito dedicato');
+        const cache = await caches.open('amev-tutela-risparmio-v1');
+        const keys = await cache.keys();
+        check(keys.filter(request => request.url.includes('/Images/esame-preventivo-bancario/')).length === 10,
+          'Slide disponibili nella cache');
+        check(!keys.some(request => request.url.endsWith('.pdf')), 'PDF non scaricati automaticamente');
+
+        const event = new win.Event('beforeinstallprompt', { cancelable: true });
+        event.prompt = async () => {};
+        event.userChoice = Promise.resolve({ outcome: 'accepted' });
+        win.dispatchEvent(event);
+        const button = doc.getElementById('savings-pwa-install');
+        check(event.defaultPrevented && !button.hidden, 'Pulsante di installazione disponibile');
+        button.click();
+        await new Promise(resolve => setTimeout(resolve, 0));
+        check(button.hidden && doc.getElementById('savings-pwa-status').textContent.includes('accettata'),
+          'Richiesta di installazione gestita');
+      } catch (error) {
+        check(false, error.message);
+      } finally {
+        frame.remove();
+        document.body.dataset.testStatus = failed ? 'fail' : 'pass';
+      }
+    })();
+  </script>
+</body>
+</html>

@@ -3,6 +3,12 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#17181a">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Tutela Risparmio">
+  <link rel="apple-touch-icon" href="/icon-192.png">
+  <link rel="manifest" href="/tutela-attiva-risparmio/manifest.webmanifest">
+  <script defer src="/tutela-attiva-risparmio/pwa.js"></script>
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/lipis/flag-icons@7.2.3/css/flag-icons.min.css">
   <link rel="stylesheet" href="../esame-preventivo.css">
   <meta name="artifact-type" content="narrative">
@@ -332,6 +338,7 @@
     .btn:hover {
       background: var(--surface-container);
     }
+    #savings-pwa-install[hidden] { display: none; }
     .btn:active {
       background: var(--surface-container-high);
     }
@@ -918,6 +925,14 @@
         <span class="status-label" id="mode-callout-label">Regime attuale: Consultazione riservata per esame di ammissibilità SIAE</span>
         <p id="mode-callout-text" style="margin:0;">Questo strumento web unifica l'opera inedita predisposta per il Deposito Opere Inedite SIAE (Mod. 350) del 27 dicembre 2026, le 16 tavole grafiche del <em>Digital Defense Dossier</em> ricostruite in forma interattiva e l'analisi forense e giuridica sulle truffe MT4. La consultazione è strutturata per consentire alla Commissione SIAE la verifica immediata di originalità, paternità anteriore e compiutezza tecnica ai fini del riconoscimento della tutela, in vista della successiva pubblicazione integrale dopo l'accettazione.</p>
       </div>
+
+      <section aria-labelledby="savings-pwa-title">
+        <h2 class="sub-title" id="savings-pwa-title">Installa Tutela Attiva del Risparmio</h2>
+        <p>Su iPhone e iPad apri la pagina in Safari, tocca Condividi e scegli «Aggiungi alla schermata Home». Su Android e nei browser desktop compatibili usa il pulsante di installazione o il menu del browser.</p>
+        <button class="btn" id="savings-pwa-install" type="button" hidden>Installa l'app web</button>
+        <p id="savings-pwa-status" role="status" aria-live="polite"></p>
+        <p>La pagina e le slide sono disponibili offline dopo il caricamento completo della PWA; i PDF multilingue richiedono una connessione.</p>
+      </section>
 
       <nav class="toc-strip" aria-label="Indice delle sezioni del dossier">
         <button type="button" class="toc-btn" onclick="scrollToSection('sec-paternita')">01 · Paternità e Ammissibilità</button>
